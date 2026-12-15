@@ -1,141 +1,537 @@
 {
-  "updatedAt": "2026-12-14T08:22:58.786Z",
-  "total": 85,
+  "updatedAt": "2026-12-15T05:53:51.839Z",
+  "total": 82,
   "articles": [
     {
-      "id": "QkJDIFdvcmxkfEJ1cm5oYW0gd2lsbCBjYWxsIG91dCBQdXRpbiBpZiBoZSBqb2lucyBHMjAgdmlhIHZpZGVvfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2Ntd3kwemplMDFnbG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Burnham will call out Putin if he joins G20 via video",
-      "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+      "id": "QWwgSmF6ZWVyYXxDb2xvbWJpYSBwbGFucyB0byBleHRyYWRpdGUgZm91ciBzdXNwZWN0cyB0byBVUyBvdmVyIHBsb3QgYWdhaW5zdCBwcmVzaWRlbnR8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMTUvY29sb21iaWEtcGxhbnMtdG8tZXh0cmFkaXRlLWZvdXItc3VzcGVjdHMtdG8tdXMtb3Zlci1wbG90LWFnYWluc3QtcHJlc2lkZW50P3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Colombia plans to extradite four suspects to US over plot against president",
+      "summary": "Authorities say the suspects belong to a rebel group Washington designated as a 'terrorist organisation' in 2021.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/colombia-plans-to-extradite-four-suspects-to-us-over-plot-against-president?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T05:14:38.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxQYWtpc3RhbmkgS2FzaG1pciBwcm90ZXN0IGVuZHMsIGJ1dCBhcHBhcmVudCBjYWxtIG1hc2tzIGxpbmdlcmluZyB0ZW5zaW9uc3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MtYW5hbHlzaXMvMjAyNi8xMi8xNS9wYWtpc3Rhbmkta2FzaG1pci1wcm90ZXN0LWVuZHMtYnV0LWFwcGFyZW50LWNhbG0tbWFza3MtbGluZ2VyaW5nLXRlbnNpb25zP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Pakistani Kashmir protest ends, but apparent calm masks lingering tensions",
+      "summary": "Analysts say the latest understanding may have contained unrest without addressing the grievances that drive it.",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/15/pakistani-kashmir-protest-ends-but-apparent-calm-masks-lingering-tensions?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T05:07:48.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxJbmRpYSBhbmQgVVMgc2lnbiAkNTAwYm4gdHJhZGUgZGVhbHxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMTUvaW5kaWEtYW5kLXVzLXNpZ24tNTAwYm4tdHJhZGUtZGVhbD90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "India and US sign $500bn trade deal",
+      "summary": "Donald Trump and Narendra Modi have overseen the signing of a major trade deal.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T04:58:19.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxDb2xvbWJpYSBjdXRzIHRpZXMgd2l0aCBDdWJhIGFuZCBOaWNhcmFndWEsIG9yZGVycyBkaXBsb21hdHMgdG8gbGVhdmV8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMTUvY29sb21iaWEtY3V0cy10aWVzLXdpdGgtY3ViYS1hbmQtbmljYXJhZ3VhLW9yZGVycy1kaXBsb21hdHMtdG8tbGVhdmU_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "Colombia cuts ties with Cuba and Nicaragua, orders diplomats to leave",
+      "summary": "De la Espriella fulfils a campaign promise to cut ties with Cuba and Nicaragua as he expels their diplomats.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/colombia-cuts-ties-with-cuba-and-nicaragua-orders-diplomats-to-leave?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T04:33:19.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXw5MS15ZWFyLW9sZCBHcmVlayB3b21hbiBldmljdGVkIGZyb20gQXRoZW5zIGhvbWUgYnkgSXNyYWVsaSBvd25lcnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMTUvOTEteWVhci1vbGQtZ3JlZWstd29tYW4tZXZpY3RlZC1mcm9tLWF0aGVucy1ob21lLWJ5LWlzcmFlbGktb3duZXI_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "91-year-old Greek woman evicted from Athens home by Israeli owner",
+      "summary": "The eviction of a 91-year-old woman from her Athens home has sparked outrage in Greece.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/91-year-old-greek-woman-evicted-from-athens-home-by-israeli-owner?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T04:26:05.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFRydW1wIHNheXMgJ2l0IHRha2VzIHR3byB0byB0YW5nbycgdG8gZW5kIHdhciBpbiBVa3JhaW5lIGFmdGVyIFB1dGluIGFkZHJlc3NlcyBHMjB8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzV5NGp6anh5N3drbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T08:13:56.000Z"
+      "publishedAt": "2026-12-15T04:15:13.000Z"
     },
     {
-      "id": "QkJDIFNwb3J0fE5ldyBaZWFsYW5kIHN1cGVyc3RhciBCYXJyZXR0IHRvIGpvaW4gQnJpc3RvbHxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvcnVnYnktdW5pb24vYXJ0aWNsZXMvYzluNzBkZXoydjMxbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "New Zealand superstar Barrett to join Bristol",
-      "summary": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-14T08:12:56.000Z"
+      "id": "QkJDIFdvcmxkfFVTIHNpZ25zIHRyYWRlIGRlYWxzIHdpdGggVmlldG5hbSBhbmQgSW5kaWEgYXQgRzIwfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtNjJwZXgyZDdxMG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-15T04:05:57.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxXb3JsZCBjaGVzcyBjaGFtcGlvbiBTaW5kYXJvdiBnaXZlbiBhIGdyYW5kIHdlbGNvbWUgYmFjayBpbiBVemJla2lzdGFufGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8xNC93b3JsZC1jaGVzcy1jaGFtcGlvbi1zaW5kYXJvdi1naXZlbi1hLWdyYW5kLXdlbGNvbWUtYmFjay1pbi11emJla2lzdGFuP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-      "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+      "id": "QWwgSmF6ZWVyYXxJc3JhZWxpIGZvcmNlcyBhcnJlc3QgQWwgSmF6ZWVyYSBjb3JyZXNwb25kZW50IGluIG9jY3VwaWVkIFdlc3QgQmFua3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8xNS9pc3JhZWxpLWZvcmNlcy1hcnJlc3QtYWwtamF6ZWVyYS1jb3JyZXNwb25kZW50LWluLW9jY3VwaWVkLXdlc3QtYmFuaz90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Israeli forces arrest Al Jazeera correspondent in occupied West Bank",
+      "summary": "Laith Jaar's arrest took place at his home northeast of Tulkarem.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank?traffic_source=rss",
       "source": "Al Jazeera",
       "category": "world",
-      "publishedAt": "2026-12-14T07:58:46.000Z"
+      "publishedAt": "2026-12-15T04:05:36.000Z"
     },
     {
-      "id": "QkJDIEJ1c2luZXNzfEJQIGFncmVlcyAkMy42Ym4gZGVhbCB0byBleGl0IE5vcnRoIFNlYSBhZnRlciA2MCB5ZWFyc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jOXpyNXp5azE2cjVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "id": "QWwgSmF6ZWVyYXxJUEwgdnMgUFNMOiBMYXN0LW1pbnV0ZSBwbGF5ZXIgd2l0aGRyYXdhbHMsIGxhdGUgc2lnbmluZ3MsIHNjaGVkdWxlcywgZHJhZnR8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9zcG9ydHMvMjAyNi8xMi8xNS9pcGwtdnMtcHNsLWxhc3QtbWludXRlLXBsYXllci13aXRoZHJhd2Fscy1sYXRlLXNpZ25pbmdzLXNjaGVkdWxlcy1kcmFmdD90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "IPL vs PSL: Last-minute player withdrawals, late signings, schedules, draft",
+      "summary": "Australia captain Mitchell Marsh's decision to quit the IPL and sign for the PSL has provoked heated debate.",
+      "url": "https://www.aljazeera.com/sports/2026/12/15/ipl-vs-psl-last-minute-player-withdrawals-late-signings-schedules-draft?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T03:44:58.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxFbnRpcmUgcG9saWNlIGRlcGFydG1lbnQgcmVzaWducyBhZnRlciA3MC15ZWFyLW9sZCB3b21hbiBpcyB0YXNlcmVkfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8xNS9lbnRpcmUtcG9saWNlLWRlcGFydG1lbnQtcmVzaWducy1hZnRlci03MC15ZWFyLW9sZC13b21hbi1pcy10YXNlcmVkP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Entire police department resigns after 70-year-old woman is tasered",
+      "summary": "An entire Oklahoma police department has resigned after an officer pepper-sprayed and tasered a 70-year-old woman.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T03:37:37.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxPcGVuQUkgbGF1bmNoZXMgQUkgdG9vbCBhbGxvd2luZyB1c2VycyB0byBjb250cm9sIHRoZWlyIGNvbXB1dGVyIGJ5IHZvaWNlfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vZWNvbm9teS8yMDI2LzEyLzE1L29wZW5haS1sYXVuY2hlcy1haS1pbnRlcmZhY2UtZm9yLWNvbnRyb2xsaW5nLWNvbXB1dGVyLWJ5LXZvaWNlP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "OpenAI launches AI tool allowing users to control their computer by voice",
+      "summary": "ChatGPT creator says Skydive works more than 10 times faster than its existing computer use capabilities.",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:58:24.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXzigJhPdXIgaGVyb-KAmTogU2lzdGVyIHJlbWVtYmVycyBEYXZpZCBBbHN0b24sIHNsYWluIGluIE1pbHdhdWtlZSBtb3NxdWUgYXR0YWNrfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE1L291ci1oZXJvLXNpc3Rlci1yZW1lbWJlcnMtZGF2aWQtYWxzdG9uLXNsYWluLWluLW1pbHdhdWtlZS1tb3NxdWUtYXR0YWNrP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "‘Our hero’: Sister remembers David Alston, slain in Milwaukee mosque attack",
+      "summary": "Sherita Alston remembers her 'baby brother' as an aspiring veterinarian who helped support her dreams of opening a cafe.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/our-hero-sister-remembers-david-alston-slain-in-milwaukee-mosque-attack?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:46:39.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxHb2luZyBkYXlzIHdpdGhvdXQgZm9vZDogSW5zaWRlIFNvdXRoIFN1ZGFu4oCZcyBodW5nZXIgY3Jpc2lzfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE1L2dvaW5nLWRheXMtd2l0aG91dC1mb29kLWluc2lkZS1zb3V0aC1zdWRhbnMtaHVuZ2VyLWNyaXNpcz90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Going days without food: Inside South Sudan’s hunger crisis",
+      "summary": "Families are surviving on wild fruits and water lilies as conflict and drought deepen the hunger crisis.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:29:24.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxJc3JhZWwgc3RyaWtlcyBMZWJhbm9uIGluIGZpcnN0IGF0dGFjayB1bmRlciBuZXcgRWlzZW5rb3QgZ292ZXJubWVudHxodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8xNS9pc3JhZWwtc3RyaWtlcy1sZWJhbm9uLWluLWZpcnN0LWF0dGFjay11bmRlci1uZXctZWlzZW5rb3QtZ292ZXJubWVudD90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Israel strikes Lebanon in first attack under new Eisenkot government",
+      "summary": "The Israeli military claims the strikes aimed to halt weapons production in eastern Lebanon.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:22:15.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEZpcnN0IG1ham9yIHJlZGVzaWduIG9mIGV1cm8gYmFua25vdGVzIHJldmVhbGVkfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2N4ZGQxdjhwOTg0NG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "First major redesign of euro banknotes revealed",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:21:05.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEd1dGVycmVzIGxhbWVudHMgZGVlcGVuaW5nIGNvbmZsaWN0IGFuZCBkaXZpc2lvbiBpbiBmYXJld2VsbCB0byBVbml0ZWQgTmF0aW9uc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jNjE1ZTg1enpxN2xvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:18:29.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxTZW5lZ2Fs4oCZcyBGYXllIGJ5cGFzc2VzIHBhcmxpYW1lbnQgdG8gZW5hY3QgMjAyNyBidWRnZXQgZm9yIElNRiBiYWlsb3V0fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE1L3NlbmVnYWxzLWZheWUtYnlwYXNzZXMtcGFybGlhbWVudC10by1lbmFjdC0yMDI3LWJ1ZGdldC1mb3ItaW1mLWJhaWxvdXQ_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "Senegal’s Faye bypasses parliament to enact 2027 budget for IMF bailout",
+      "summary": "President Faye decrees Senegal's 2027 budget, bypassing parliament again to unlock a $2.2bn IMF loan.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/senegals-faye-bypasses-parliament-to-enact-2027-budget-for-imf-bailout?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T02:03:09.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxNZXhpY2FuIGluZmx1ZW5jZXIgc2hvdCBkZWFkIGR1cmluZyBsaXZlc3RyZWFtfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8xNS9tZXhpY2FuLWluZmx1ZW5jZXItc2hvdC1kZWFkLWR1cmluZy1saXZlc3RyZWFtLTM_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "Mexican influencer shot dead during livestream",
+      "summary": "Mexican influencer and business owner Carlos Aguilar, known as ‘El Soras’, was shot dead while livestreaming a promotion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/mexican-influencer-shot-dead-during-livestream-3?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T01:32:11.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxPcmFjbGUgc2FpZCBpdCBpbW1lZGlhdGVseSBzb2xkIE1pY3Jvc29mdOKAmXMgYWJhbmRvbmVkIEdQVXN8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29yYWNsZS1zYWlkLWl0LWltbWVkaWF0ZWx5LXNvbGQtbWljcm9zb2Z0cy1hYmFuZG9uZWQtZ3B1cy8",
+      "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+      "summary": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-15T01:06:42.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxOb3J0aCBLb3JlYSBzZXRzIG51Y2xlYXIgcHJvZ3JhbW1lIGdvYWxzLCBkZWZ5aW5nIGNhbGxzIHRvIGRlbnVjbGVhcmlzZXxodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8xNS9ub3J0aC1rb3JlYS1zZXRzLW51Y2xlYXItcHJvZ3JhbW1lLWdvYWxzLWRlZnlpbmctY2FsbHMtdG8tZGVudWNsZWFyaXNlP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+      "summary": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
+      "url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-15T01:00:39.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxPcmFjbGUgdGh1bWJzIGl0cyBub3NlIGF0IEFJIGJlYXJzLCBzYXlzIGl04oCZcyDigJhmdWxseSBmdW5kZWTigJkgdGhyb3VnaCAyMDMwIGZvciBpdHMgQUkgYnVpbGQgb3V0fGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xNC9vcmFjbGUtdGh1bWJzLWl0cy1ub3NlLWF0LWFpLWJlYXJzLXNheXMtaXRzLWZ1bGx5LWZ1bmRlZC10aHJvdWdoLTIwMzAtZm9yLWl0cy1haS1idWlsZC1vdXQv",
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build out",
+      "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-15T00:46:47.000Z"
+    },
+    {
+      "id": "QkJDIEJ1c2luZXNzfFdpbGwgdGhlIE52aWRpYSBzY2FuZGFsIGhlbHAgcml2YWwgY2hpcCBtYWtlcnM_fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NyODY4Mmo5NjlkMm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "business",
-      "publishedAt": "2026-12-14T07:54:31.000Z"
+      "publishedAt": "2026-12-15T00:03:13.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXzigJhLaWxsaW5n4oCZIG9mIHN0dWRlbnRzIGluIGZhcm0gbWFya3MgYW5vdGhlciBncmltIHllYXIgZm9yIEluZGlhbiBNdXNsaW1zfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE0L2tpbGxpbmctb2Ytc3R1ZGVudHMtaW4tZmFybS1tYXJrcy1hbm90aGVyLWdyaW0teWVhci1mb3ItaW5kaWFuLW11c2xpbXM_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
-      "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T07:45:38.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxNdXNzb2xpbmksIExhemlvICYgdGhlIGxlZ2FjeSBvZiBmYXNjaXNtfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vZ2FtZS10aGVvcnkvMjAyNi8xMi8xNC9tdXNzb2xpbmktbGF6aW8tdGhlLWxlZ2FjeS1vZi1mYXNjaXNtP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Mussolini, Lazio & the legacy of fascism",
-      "summary": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
-      "url": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T07:33:45.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxJcyB0aGUgVHJ1bXAgYWRtaW5pc3RyYXRpb24gYWJhbmRvbmluZyBMZWJhbm9uP3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL29waW5pb25zLzIwMjYvMTIvMTQvaXMtdGhlLXRydW1wLWFkbWluaXN0cmF0aW9uLWFiYW5kb25pbmctbGViYW5vbj90cmFmZmljX3NvdXJjZT1yc3M",
-      "title": "Is the Trump administration abandoning Lebanon?",
-      "summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T07:32:34.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEJhdHRsZXMgRW5nbGFuZCBtdXN0IHdpbiB0byBoYXZlIGFueSBjaGFuY2Ugb2YgYmVhdGluZyBTQXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvY3JpY2tldC9hcnRpY2xlcy9jcjYycDFnMTluMGpvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Battles England must win to have any chance of beating SA",
-      "summary": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
+      "id": "QkJDIFNwb3J0fERlIFplcmJpJ3MgSmFudWFyeSBkaWxlbW1hIGFzIFRvdHRlbmhhbSBzdHJpa2VyIHByb2JsZW1zIGxhaWQgYmFyZXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvYXJ0aWNsZXMvY21seWpsZDdsODkwbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "sports",
-      "publishedAt": "2026-12-14T07:32:21.000Z"
+      "publishedAt": "2026-12-14T23:43:46.000Z"
     },
     {
-      "id": "QkJDIFNwb3J0fEJpbGxzIGRlbnkgUGFja2VycyBhcyA0OWVycyBib29rIHBsYXktb2ZmIHNwb3QgLSBORkwgd2VlayAxNHxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvYW1lcmljYW4tZm9vdGJhbGwvYXJ0aWNsZXMvYzZtMjVybDc5bXkybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-      "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
+      "id": "QkJDIFdvcmxkfEJpbGxpb25haXJlIFdhcnJlbiBCdWZmZXR0IGxlYXZlcyBtaWxsaW9ucyBmb3IgbG9uZ3RpbWUgZW1wbG95ZWVzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2Ntejlkeno5anp6eW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T23:27:58.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFBTRyByaXZhbCBBcnNlbmFsIGZvciBOdXNhIC0gVHVlc2RheSdzIGdvc3NpcHxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvYXJ0aWNsZXMvY3c1eTFtZXJsZGt2bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "sports",
-      "publishedAt": "2026-12-14T07:12:50.000Z"
+      "publishedAt": "2026-12-14T23:25:21.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXzigJhObyBwZXJzb25hbCByZW1hcmtz4oCZOiBJbmRpYeKAmXMgY3JpY2tldCBib2FyZCB3YXJucyBhZnRlciBHYW1iaGlyIG91dGJ1cnN0fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vc3BvcnRzLzIwMjYvMTIvMTQvbm8tcGVyc29uYWwtcmVtYXJrcy1pbmRpYXMtY3JpY2tldC1ib2FyZC13YXJucy1hZnRlci1nYW1iaGlyLW91dGJ1cnN0P3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "‘No personal remarks’: India’s cricket board warns after Gambhir outburst",
-      "summary": "BCCI sets out media guidelines for players and officials after Gautam Gambhir's attack on critics at news conference.",
-      "url": "https://www.aljazeera.com/sports/2026/12/14/no-personal-remarks-indias-cricket-board-warns-after-gambhir-outburst?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T06:54:14.000Z"
+      "id": "QkJDIFNwb3J0fENydXogSGV3aXR0IC0gc29uIG9mIExsZXl0b24gLSBnaXZlbiBBdXN0cmFsaWFuIE9wZW4gd2lsZGNhcmR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L3Rlbm5pcy9hcnRpY2xlcy9jNmdxeGR3ZzJ2NzRvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Cruz Hewitt - son of Lleyton - given Australian Open wildcard",
+      "summary": "Cruz Hewitt, the son of former world number one Lleyton Hewitt, will make his Grand Slam main draw debut at the Australian Open after receiving a wildcard.",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/c6gqxdwg2v74o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T23:21:40.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxOaXRoeWEgUmFtYW4gc3dvcm4gaW4gYXMgTG9zIEFuZ2VsZXMgbWF5b3J8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMTQvbml0aHlhLXJhbWFuLXN3b3JuLWluLWFzLWxvcy1hbmdlbGVzLW1heW9yP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Nithya Raman sworn in as Los Angeles mayor",
-      "summary": "Raman says the US city is suffering from a 'crisis of spirit' and urges residents to 'raise your expectations'.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/nithya-raman-sworn-in-as-los-angeles-mayor?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T06:50:00.000Z"
+      "id": "QkJDIFNwb3J0fEZvcm1lciB3aW5uZXJzIFNtaXRoIGFuZCBDcm9zcyBwcm9ncmVzcyB0byBzZWNvbmQgcm91bmR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2RhcnRzL2FydGljbGVzL2M2bHl3ZTdlMDEycG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Former winners Smith and Cross progress to second round",
+      "summary": "Former champions Michael Smith and Rob Cross progress to the second round of the PDC World Championship with comfortable victories.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6lywe7e012po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T23:16:29.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxTZWFyY2ggdW5kZXJ3YXkgZm9yIGRvemVucyB0cmFwcGVkIGJ5IEluZGlhIG1pbmUgYmxhc3R8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS92aWRlby9uZXdzZmVlZC8yMDI2LzEyLzE0L3NlYXJjaC11bmRlcndheS1mb3ItZG96ZW5zLXRyYXBwZWQtYnktaW5kaWEtbWluZS1ibGFzdD90cmFmZmljX3NvdXJjZT1yc3M",
-      "title": "Search underway for dozens trapped by India mine blast",
-      "summary": "At least two workers have died and dozens remain trapped after a coal mine explosion in India's West Bengal state.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/search-underway-for-dozens-trapped-by-india-mine-blast?traffic_source=rss",
-      "source": "Al Jazeera",
+      "id": "VGVjaENydW5jaHxLb2RpYWsgQUkgbWFrZXMgdGhlIGxlYXAgdG8gY29tbWVyY2lhbCBkcml2ZXJsZXNzIHRydWNraW5nIG9uIHB1YmxpYyBoaWdod2F5c3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTQva29kaWFrLWFpLW1ha2VzLXRoZS1sZWFwLXRvLWNvbW1lcmNpYWwtZHJpdmVybGVzcy10cnVja2luZy1vbi1wdWJsaWMtaGlnaHdheXMv",
+      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "summary": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T23:13:28.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fEEgJ3dlaXJkJyBhbmQgJ2NoYW90aWMnIFByZW1pZXIgTGVhZ3VlIC0gbG93IHF1YWxpdHkgb3IgaGFyZGVyIHRoYW4gZXZlcj98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2Nta2c1d3dwZTR6OG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+      "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T23:10:23.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFdobyBoYXMgbWFkZSBUcm95J3MgUHJlbWllciBMZWFndWUgdGVhbSBvZiB0aGUgd2Vlaz98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2M2NGdudnZ6MGoxMm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T23:05:20.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fEh1bGwgcHVuaXNoIFNwdXJzJyBlYXJseSBlcnJvcnMgdG8gZXh0ZW5kIHVuYmVhdGVuIHJ1bnxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2M5OHI3NDQweHpneW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Hull punish Spurs' early errors to extend unbeaten run",
+      "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T22:32:57.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFRlZW5hZ2VyIHBsZWFkcyBub3QgZ3VpbHR5IHRvIG11cmRlciBvZiBjaGVmIGluIE5ldyBZb3JrIHN1YndheSBhdHRhY2t8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2pseWQ0cHhrZzQ3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "summary": "Naizaya Gaddist will be tried as an adult in criminal court, while the other two suspects, aged 13 and 15, will face charges in family court.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T06:48:23.000Z"
+      "publishedAt": "2026-12-14T22:25:15.000Z"
     },
     {
       "id": "QkJDIFNwb3J0fCdCcmFpbiB0ZWFtICYgdGhlIHByb2Zlc3NvcicgLSBob3cgSHVsbCBDaXR5IGFyZSBkZWZ5aW5nIHRoZSBvZGRzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb290YmFsbC9hcnRpY2xlcy9jdmtnNTB3ZDQxM2tvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
       "title": "'Brain team & the professor' - how Hull City are defying the odds",
-      "summary": "As Hull City prepare to host Tottenham on Monday, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
+      "summary": "After Hull City beat Tottenham to move sixth, BBC Sport looks at how the Tigers have defied the odds since winning promotion to the Premier League.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
       "source": "BBC Sport",
       "category": "sports",
-      "publishedAt": "2026-12-14T06:41:16.000Z"
+      "publishedAt": "2026-12-14T22:00:38.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxUcmlidXRlcyBhdCBTeWRuZXnigJlzIEJvbmRpIEJlYWNoIG9uIGFubml2ZXJzYXJ5IG9mIEhhbnVra2FoIG1hc3NhY3JlfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8xNC90cmlidXRlcy1hdC1zeWRuZXlzLWJvbmRpLWJlYWNoLW9uLWFubml2ZXJzYXJ5LW9mLWhhbnVra2FoLW1hc3NhY3JlP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Tributes at Sydney’s Bondi Beach on anniversary of Hanukkah massacre",
-      "summary": "Surf lifesavers have paused at Sydney’s Bondi Beach to mark the one-year anniversary of the Hanukkah massacre.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss",
-      "source": "Al Jazeera",
+      "id": "QkJDIFdvcmxkfERpcGxvbWFjeSBhbmQgVHJ1bXAgYnJhbmRpbmcgY29sbGlkZSBhdCBHMjAgc3VtbWl0fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL3ZpZGVvcy9jOTE0M2RkZHlybG5vP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Diplomacy and Trump branding collide at G20 summit",
+      "summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+      "url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T06:04:00.000Z"
+      "publishedAt": "2026-12-14T21:38:18.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxJcmFuIGNsYWltcyBkcm9uZSBhdHRhY2sgb24gS3V3YWl0aSBhaXJiYXNlfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE0L2lyYW4tY2xhaW1zLWRyb25lLWF0dGFjay1vbi1rdXdhaXRpLWFpcmJhc2U_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Iran claims drone attack on Kuwaiti airbase",
-      "summary": "Kuwait's Foreign Ministry condemns 'repeated, criminal Iranian attacks' on the country.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
-      "source": "Al Jazeera",
+      "id": "QkJDIFNwb3J0fExhY2sgb2YgcmVzcG9uc2UgdG8gVGFybGluZyBkZWF0aCB1bmJlYXJhYmxlLCBzYXlzIGZhdGhlcnxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvY3ljbGluZy9hcnRpY2xlcy9jeDRnbnF5Z2pubGVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Lack of response to Tarling death unbearable, says father",
+      "summary": "The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an \"unbearable\" lack of subsequent action from the sport's world governing body.",
+      "url": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T21:12:15.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxQZXJwbGV4aXR5IHJhaXNlcyBhdCAkMzVCIHZhbHVhdGlvbiB3aXRoIHBhcnRpY2lwYXRpb24gZnJvbSBOdmlkaWF8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L3BlcnBsZXhpdHktcmFpc2VzLWF0LTM1LWJpbGxpb24tdmFsdWF0aW9uLXdpdGgtcGFydGljaXBhdGlvbi1mcm9tLW52aWRpYS8",
+      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "summary": "Perplexity's pivot to enterprise AI is working.",
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T20:41:52.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxPcGVuQUnigJlzIFNreWRpdmUgb2ZmZXJzIGhpZ2gtc3BlZWQgdm9pY2UtY29udHJvbGxlZCBjb21wdXRlciB1c2V8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L29wZW5haXMtc2t5ZGl2ZS1vZmZlcnMtaGlnaC1zcGVlZC12b2ljZS1jb250cm9sbGVkLWNvbXB1dGVyLXVzZS8",
+      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+      "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T19:38:11.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxBcHBsZSBzYXlzIFNpcmkgUmVjYXAgYW5kIExpdmUgUmV3aW5kIHdvbuKAmXQgc2hpcCB3aXRoIGl0cyBsYXRlc3Qgc29mdHdhcmUgdXBkYXRlfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xNC9hcHBsZS1zYXlzLXNpcmktcmVjYXAtYW5kLWxpdmUtcmV3aW5kLXdvbnQtc2hpcC13aXRoLWl0cy1sYXRlc3Qtc29mdHdhcmUtdXBkYXRlLw",
+      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T19:32:28.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxDbGlja0hvdXNlIHJhaXNlcyAkNTAwTSBhdCAkMjVCIHZhbHVhdGlvbiBmcm9tIEdvbGRtYW4gU2FjaHN8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2NsaWNraG91c2UtcmFpc2VzLTUwMG0tYXQtMjViLXZhbHVhdGlvbi1mcm9tLWdvbGRtYW4tc2FjaHMv",
+      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+      "summary": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T19:20:57.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxBbnRhcmVzIE51Y2xlYXIgaGFzIHJhaXNlZCAkOTM1TSBpbiBsZXNzIHRoYW4gNSBtb250aHMgYXMgQUkgcG93ZXIgZGVtYW5kIGNvbnRpbnVlcyB0byByaXNlfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xNC9hbnRhcmVzLW51Y2xlYXItaGFzLXJhaXNlZC05MzVtLWluLWxlc3MtdGhhbi01LW1vbnRocy1hcy1haS1wb3dlci1kZW1hbmQtY29udGludWVzLXRvLXJpc2Uv",
+      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+      "summary": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T19:13:47.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fEZ1cnkgZG9lcyBub3QgbmVlZCB0byBmaWdodCBhbnltb3JlIC0gV2FycmVufGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9ib3hpbmcvYXJ0aWNsZXMvY3dyN2dkazU1M2c1bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Fury does not need to fight anymore - Warren",
+      "summary": "Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T19:03:29.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fExhbSdzIHBlcnNvbmFsIHRvdWNoIGFuZCB0aGUgZHJhdyBvZiBCcmlzdG9sIC0gaG93IEJhcnJldHQgYmVjYW1lIGEgQmVhcnxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvcnVnYnktdW5pb24vYXJ0aWNsZXMvY21uOTB3cGw1anYzbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Lam's personal touch and the draw of Bristol - how Barrett became a Bear",
+      "summary": "Bristol Bears director of rugby Pat Lam explains how they signed All Black great Beauden Barrett and what attracted him to the club.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T18:30:56.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxEaXNuZXkrIHdpbGwgc29vbiBpbmNsdWRlIFRpa1RvayB2aWRlb3MgZnJvbSBmYW5zIGFuZCBjcmVhdG9yc3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTQvZGlzbmV5LXdpbGwtc29vbi1pbmNsdWRlLXRpa3Rvay12aWRlb3MtZnJvbS1mYW5zLWFuZC1jcmVhdG9ycy8",
+      "title": "Disney+ will soon include TikTok videos from fans and creators",
+      "summary": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+      "url": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T18:17:53.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFNhdGVsbGl0ZSBpbWFnZXMgcmV2ZWFsIHNjYWxlIG9mIFNlcmJpYSBibGFzdCBkYW1hZ2V8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvdmlkZW9zL2N3ODA4NG0xOHJ5M28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Satellite images reveal scale of Serbia blast damage",
+      "summary": "More than 2,000 buildings have been damaged or destroyed in a deadly blast at an explosives factory in Serbia, BBC Verify analysis shows.",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T05:35:32.000Z"
+      "publishedAt": "2026-12-14T18:07:22.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfE5pZ2VyaWEgaXMgd29ybGQncyBzZWNvbmQtZGVhZGxpZXN0IGNvbmZsaWN0IG5hdGlvbiBhZnRlciBVa3JhaW5lIC0gcmVwb3J0fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NydmcyeXZkeHF4OG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+      "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T18:06:30.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEluIHRoZSBhYnNlbmNlIG9mIGFuc3dlcnMsIHJ1bW91cnMgc3dpcmwgb3ZlciBkZWFkbHkgU2VyYmlhbiBleHBsb3Npb258aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY203MDJseTRuNDllbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+      "summary": "Human error, mechanical failure or state-sponsored sabotage – whatever the story of Prva Iskra may be, it is a defining one.",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T17:55:28.000Z"
+    },
+    {
+      "id": "QkJDIEJ1c2luZXNzfEludmVzdG1lbnQgZmlybSBBSiBCZWxsIGxhdGVzdCB0byBiZSBoaXQgYnkgc3VzcGVjdGVkIGN5YmVyLWF0dGFja3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jNjNyZ2V6Mjd6cDlvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Investment firm AJ Bell latest to be hit by suspected cyber-attack",
+      "summary": "The firm says it has \"identified a security incident\" and is contacting affected customers.",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "business",
+      "publishedAt": "2026-12-14T17:52:09.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxNaWNyb3NvZnQgaXMgaW52ZXN0aWdhdGluZyBhIG5ldyBvdXRhZ2UgYWZmZWN0aW5nIE1pY3Jvc29mdCAzNjUgc2VydmljZXMsIGluY2x1ZGluZyBUZWFtc3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTQvbWljcm9zb2Z0LWlzLWludmVzdGlnYXRpbmctYS1uZXctb3V0YWdlLWFmZmVjdGluZy1taWNyb3NvZnQtMzY1LXNlcnZpY2VzLWluY2x1ZGluZy10ZWFtcy8",
+      "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+      "summary": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+      "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T17:49:03.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEphcGFuZXNlIGNob29zZSAnc3Rvcm0nIGFzIG5hdGlvbidzIHdvcmQgb2YgdGhlIHllYXJ8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3c3ODIza3luMzB4bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Japanese choose 'storm' as nation's word of the year",
+      "summary": "\"Arashi\" was chosen because it best reflected the mood of the country, after a year of tumult and severe weather.",
+      "url": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T17:17:00.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxLYXJhIHJhaXNlcyAkOC4yTSB0byBjb29sIEFJIGNoaXBzIHdpdGggbGFiLWdyb3duIGRpYW1vbmRzfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xNC9rYXJhLXJhaXNlcy04LTJtLXRvLWNvb2wtYWktY2hpcHMtd2l0aC1sYWItZ3Jvd24tZGlhbW9uZHMv",
+      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+      "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxHb29nbGXigJlzIG5ldyBHZW1pbmkgYWdlbnQgdGFrZXMgb24gTXVzZSBhbmQgSW5zdGluY3R8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L2dvb2dsZXMtbmV3LWdlbWluaS1hZ2VudC10YWtlcy1vbi1tdXNlLWFuZC1pbnN0aW5jdC8",
+      "title": "Google’s new Gemini agent takes on Muse and Instinct",
+      "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T17:00:00.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxWYXkgaXMgYnJpbmdpbmcgaXRzIHJlbW90ZWx5IGRyaXZlbiBjYXJzIHRvIHJvYm90YXhpIGNvdW50cnl8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzE0L3ZheS1pcy1icmluZ2luZy1pdHMtcmVtb3RlbHktZHJpdmVuLWNhcnMtdG8tcm9ib3RheGktY291bnRyeS8",
+      "title": "Vay is bringing its remotely driven cars to robotaxi country",
+      "summary": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+      "url": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T16:42:43.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxBIGZyZXNoIHdhdmUgb2YgQUktbGVkIGhhY2tzIGhpdCBkb3plbnMgb2YgVVMgZ292ZXJubWVudCB3ZWJzaXRlc3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTQvYS1mcmVzaC13YXZlLW9mLWFpLWxlZC1oYWNrcy1oaXQtZG96ZW5zLW9mLXUtcy1nb3Zlcm5tZW50LXdlYnNpdGVzLw",
+      "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+      "summary": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T16:38:52.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFNpeC1nYW1lIGJhbiBpcyBzYWQgYW5kIHdlaXJkIC0gU3ByaW5nYm9rcycgRXJhc211c3xodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvcnVnYnktdW5pb24vYXJ0aWNsZXMvY3dwOWQzcGVtMDh6bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Six-game ban is sad and weird - Springboks' Erasmus",
+      "summary": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T16:25:43.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFJ1c3NpYSBjb25maXJtcyBDaHJpc3RtYXMgYW5kIE5ldyBZZWFyIGNlYXNlZmlyZXMgaW4gVWtyYWluZXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9ja3E2ZTNqeTZndjVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T16:23:19.000Z"
+    },
+    {
+      "id": "VGVjaENydW5jaHxUaGlzIGlQaG9uZSBhcHAgcmUtY3JlYXRlcyB0aGUgaVBvZCDigJQgYW5kIHR1cm5zIHRoZSBEdW8gaW50byBhbiBpVHVuZXMgbGlicmFyeXxodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTQvdGhpcy1pcGhvbmUtYXBwLXJlY3JlYXRlcy10aGUtaXBvZC1hbmQtdHVybnMtdGhlLWR1by1pbnRvLWFuLWl0dW5lcy1saWJyYXJ5Lw",
+      "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+      "summary": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+      "url": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+      "source": "TechCrunch",
+      "category": "technology",
+      "publishedAt": "2026-12-14T16:21:38.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfElzcmFlbCdzIG5ldyBjYWJpbmV0IGFwcHJvdmVzIGlucXVpcnkgaW50byA3IE9jdG9iZXIgMjAyMyBhdHRhY2t8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY205MzBldnExbnYxbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+      "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-14T16:03:02.000Z"
+    },
+    {
+      "id": "QkJDIFRlY2hub2xvZ3l8VUsgbXVzdCBidWlsZCBtb3JlIGRhdGEgY2VudHJlcyB0byBzdXBwb3J0IEFJLCBzYXlzIGV4LVBNIEJsYWlyfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2Nqa2drN3pxdndlcW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "technology",
+      "publishedAt": "2026-12-14T15:57:56.000Z"
+    },
+    {
+      "id": "QkJDIEJ1c2luZXNzfFRyYWRlIHdhcnMsIHJlYWwgd2FycyBhbmQgdGhlIGVjb25vbWljcyBvZiB0aGUgRzIwfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL3ZpZGVvcy9jNnJlZ3Jwbnl2MTFvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Trade wars, real wars and the economics of the G20",
+      "summary": "From trade wars to actual wars and the risks posed by AI, the BBC's Faisal Islam unpacks the big issues on the table at the G20 summit.",
+      "url": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "business",
+      "publishedAt": "2026-12-14T15:44:55.000Z"
     },
     {
       "id": "QkJDIFdvcmxkfENoaW5hIGVhcnRocXVha2Uga2lsbHMgNjEgYXMgcmVzY3VlcnMgc2VhcmNoIGZvciBzdXJ2aXZvcnMgaW4gZnJlZXppbmcgd2VhdGhlcnxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jNnA5ZDMwNzI3anJvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -144,43 +540,61 @@
       "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T05:33:36.000Z"
+      "publishedAt": "2026-12-14T15:03:43.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxIb3cgYW50aS1NdXNsaW0gaGF0cmVkIHdhcyBtYWRlIHJlc3BlY3RhYmxlIGluIHRoZSBVU3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL29waW5pb25zLzIwMjYvMTIvMTQvaG93LWFudGktbXVzbGltLWhhdHJlZC13YXMtbWFkZS1yZXNwZWN0YWJsZS1pbi10aGUtdXM_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "How anti-Muslim hatred was made respectable in the US",
-      "summary": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T05:32:24.000Z"
+      "id": "QkJDIFNwb3J0fEhvdyBNYW4gVXRkIGRlZmVuY2UgaGFzIGdvdCB3b3JzZSAtIGFuZCBhIGRpbGVtbWEgZm9yIEphbnVhcnl8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2NyandqNTE1MTUxeW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "How Man Utd defence has got worse - and a dilemma for January",
+      "summary": "Manchester United can't stop conceding goals and it risks costing them their place in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crjwj515151yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T13:07:01.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxHMjAgTWlhbWkgc3VtbWl0OiBXaG_igJlzIGF0dGVuZGluZywgd2hv4oCZcyBub3QgYW5kIHdoYXTigJlzIG9uIHRoZSBhZ2VuZGE_fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE0L2cyMC1taWFtaS1zdW1taXQtd2hvcy1hdHRlbmRpbmctd2hvcy1ub3QtYW5kLXdoYXRzLW9uLXRoZS1hZ2VuZGE_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-      "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T05:31:51.000Z"
+      "id": "QkJDIEJ1c2luZXNzfE1ldGEgcmVzb2x2ZXMgb3V0YWdlIGFmdGVyIEluc3RhZ3JhbSwgRmFjZWJvb2sgYW5kIFdoYXRzQXBwIGdvIGRvd258aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2tlZHE3eHB4cWw3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "business",
+      "publishedAt": "2026-12-14T12:53:07.000Z"
     },
     {
-      "id": "QkJDIFdvcmxkfFRydW1wIHRvIGhvc3QgbmV3IElzcmFlbGkgUE0gaW4gRmxvcmlkYSBuZXh0IHdlZWt8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3FuNzA0Nm0xazc3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Trump to host new Israeli PM in Florida next week",
-      "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "id": "QkJDIEJ1c2luZXNzfEJQIGFncmVlcyAkMy42Ym4gZGVhbCB0byBleGl0IE5vcnRoIFNlYSBhZnRlciA2MCB5ZWFyc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jOXpyNXp5azE2cjVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+      "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "business",
+      "publishedAt": "2026-12-14T12:31:22.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFZhc3NldXIgcmVzaWducyBhcyBGZXJyYXJpIHRlYW0gYm9zcyBhZnRlciBkaWZmaWN1bHQgc2Vhc29ufGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb3JtdWxhMS9hcnRpY2xlcy9jNmx5d2V6dnJybjhvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "summary": "Frederic Vasseur resigns as Ferrari team principal with immediate effect.",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T10:08:56.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFRoZSBFbmdsaXNoIGNvYWNoZXMgc2V0IHRvIGJhdHRsZSB0aGUgTGlvbmVzc2VzIGluIEJyYXppbHxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvYXJ0aWNsZXMvY2pseWRxcnd2cWRrbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "The English coaches set to battle the Lionesses in Brazil",
+      "summary": "When the Lionesses head to the 2027 Women's World Cup next summer, there will be four Englishwomen hoping to beat them to the title.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlydqrwvqdko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-14T08:00:26.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFJhY2UgdG8gZmluZCBzdXJ2aXZvcnMgYXMgZG96ZW5zIGZlYXJlZCB0cmFwcGVkIGluIEluZGlhIGNvYWwgbWluZXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jMzJsNTg3NXZycHFvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Race to find survivors as dozens feared trapped in India coal mine",
+      "summary": "More than 50 workers are feared trapped underground after an explosion at a coal mine in West Bengal.",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-14T05:17:58.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxEZWF0aCB0b2xscyByaXNlcyBhZnRlciBlYXJ0aHF1YWtlIGhpdHMgbm9ydGh3ZXN0IENoaW5hfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8xNC9kZWF0aC10b2xscy1yaXNlcy1hZnRlci1lYXJ0aHF1YWtlLWhpdHMtbm9ydGh3ZXN0LWNoaW5hP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Death tolls rises after earthquake hits northwest China",
-      "summary": "A magnitude 5.8 earthquake struck China's northwestern Gansu province, killing more than 60 people.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T05:17:33.000Z"
+      "publishedAt": "2026-12-14T06:57:45.000Z"
     },
     {
       "id": "QkJDIEJ1c2luZXNzfEFudGhyb3BpYyBib3NzIHNheXMgJ3dlIGRvbid0IGtub3cgaG93JyBBSSBtb2RlbHMgd29ya3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jcjBxanhsNWRrd2RvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -192,44 +606,8 @@
       "publishedAt": "2026-12-14T04:45:19.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxUcnVtcCDigJhub3QgaGFwcHnigJkgd2l0aCBIb3V0aGkgdGFyZ2V0aW5nIG9mIFNhdWRpIEFyYWJpYXxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMTQvdHJ1bXAtbm90LWhhcHB5LXdpdGgtaG91dGhpLXRhcmdldGluZy1vZi1zYXVkaS1hcmFiaWE_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
-      "summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T03:52:09.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxBdXN0cmFsaWHigJlzIEFsYmFuZXNlIGNhbGxzIGZvciBodW1hbiBvdmVyc2lnaHQgYXMgQUkgY3liZXJhdHRhY2tzIGVzY2FsYXRlfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzE0L2F1c3RyYWxpYXMtYWxiYW5lc2UtY2FsbHMtZm9yLWh1bWFuLW92ZXJzaWdodC1hcy1haS1jeWJlcmF0dGFja3MtZXNjYWxhdGU_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Australia’s Albanese calls for human oversight as AI cyberattacks escalate",
-      "summary": "Opposition says Australia is 'under cyber siege' as data of millions exposed in tsunami of hacks.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T03:41:08.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxFYXJ0aHF1YWtlIGluIG5vcnRod2VzdCBDaGluYSBraWxscyBhdCBsZWFzdCA2MSBwZW9wbGV8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMTQvZWFydGhxdWFrZS1pbi1ub3J0aHdlc3QtY2hpbmEta2lsbHMtYXQtbGVhc3QtMzk_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Earthquake in northwest China kills at least 61 people",
-      "summary": "Quake in Gansu kills at least 59 in the province and two more in the neighbouring region of Ningxia, state media report.",
-      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-14T03:02:15.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfENhbmFkYSdzIGZvcm1lciBQcmltZSBNaW5pc3RlciBQYXVsIE1hcnRpbiBkaWVzIGFnZWQgODh8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3dqM2tkeDYxbG44bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
-      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
-      "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-14T01:08:02.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfCdUaGVyZSdzIG5vIHN0aWdtYSBpbiBhc2tpbmcnOiBIb3cgdG8gc3BsaXQgdGhlIGNvc3Qgb2YgQ2hyaXN0bWFzIGRpbm5lciB3aXRob3V0IGZhbGxpbmcgb3V0fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtNjJwNHJnbm5kZW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+      "id": "QkJDIEJ1c2luZXNzfFNob3VsZCBJIGFzayBteSBmYW1pbHkgdG8gcGF5IHRvd2FyZHMgQ2hyaXN0bWFzIGRpbm5lcj98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY202MnA0cmdubmRlbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Should I ask my family to pay towards Christmas dinner?",
       "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
       "url": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
@@ -246,240 +624,6 @@
       "publishedAt": "2026-12-13T23:34:11.000Z"
     },
     {
-      "id": "QkJDIFNwb3J0fERlZmVuc2l2ZSBzaGFtYmxlcyBhbmQgbWlzc2VkIGNoYW5jZXMgLSBNYW4gVXRkIHN1cnZpdmFsIGluIHNlcmlvdXMgZG91YnR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2M2eDI4endnNTh4cW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
-      "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T23:23:53.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxJbiAyMDI3LCBBcHBsZSBjb3VsZCBsYXVuY2ggc21hcnQgZ2xhc3NlcyBhbmQgc28gbWFueSBpUGhvbmVzfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMy9uZXh0LXllYXItYXBwbGUtY291bGQtbGF1bmNoLXNtYXJ0LWdsYXNzZXMtYW5kLXNvLW1hbnktaXBob25lcy8",
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T21:51:05.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fE1hbiBVdGQgc3RheSBpbiByZWxlZ2F0aW9uIHpvbmUgYWZ0ZXIgZGVmZWF0IGJ5IGJvdHRvbSBzaWRlIFBhbGFjZXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2NyNXkxOTlsZDM3MG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
-      "summary": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:37:00.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEFyc2VuYWwgdGhyYXNoIEJvdXJuZW1vdXRoIHRvIGV4dGVuZCBsZWFkIGF0IHRvcCBvZiB0YWJsZXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2M4ZTM5ZGQydzF4NG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Arsenal thrash Bournemouth to extend lead at top of table",
-      "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:29:13.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEphY2tzb24gaGl0cyBoYXQtdHJpY2sgYXMgQXN0b24gVmlsbGEgZGVtb2xpc2ggQ292ZW50cnl8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL3ZpZGVvcy9jcTgwOG1tZzBrNW5vP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-      "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:28:12.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEJyaWdodG9uIGVuZCB3aW5sZXNzIHJ1biB3aXRoIHZpY3RvcnkgYWdhaW5zdCBFdmVydG9ufGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb290YmFsbC92aWRlb3MvY21yNGcxMXF5MTZnbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Brighton end winless run with victory against Everton",
-      "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:28:04.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fE8nTmllbiBnZXRzIGZpcnN0IFByZW1pZXIgTGVhZ3VlIGdvYWwgYXMgU3VuZGVybGFuZCBkcmF3IHdpdGggRm9yZXN0fGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb290YmFsbC92aWRlb3MvY2swNTNkZDkzMHJwbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-      "summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:27:54.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEFzdG9uIE1hcnRpbiBkaXRjaCBzcG9uc29yIHRoYXQgc3VwcGxpZXMgSXNyYWVsaSBhcm15fGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb3JtdWxhMS9hcnRpY2xlcy9jNnp4dnpucmt2cGtvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Aston Martin ditch sponsor that supplies Israeli army",
-      "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T21:14:00.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFNlcmJpYSBleHBsb3Npb24gZGVhdGggdG9sbCByaXNlcyB0byAxNCBhcyB0aG91c2FuZHMgc3RpbGwgZGlzcGxhY2VkfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtNGduNWRkNXcyOW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-      "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T20:59:41.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEEgcGxlYSB0aGF0IG1vdmVkIHRoZSBQTSAtIEdvb2RidXJuIHdpbnMgSGVsZW4gUm9sbGFzb24gYXdhcmR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L3N3aW1taW5nL2FydGljbGVzL2N3OHI3Mm44bjU4bG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "A plea that moved the PM - Goodburn wins Helen Rollason award",
-      "summary": "Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T20:18:05.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfEpvdXJuZXkgZHJ1bW1lciBEZWVuIENhc3Ryb25vdm8gZGllcyBhZ2VkIDYyfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2M2bjRla200ajE4dm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Journey drummer Deen Castronovo dies aged 62",
-      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T20:10:42.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxUaGUgYmVzdCBhcHBzIHRvIG1ha2UgbmV3IGZyaWVuZHMgcmlnaHQgbm93fGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMy9hcy1wZW9wbGUtbG9vay1mb3Itd2F5cy10by1tYWtlLW5ldy1mcmllbmRzLWhlcmUtYXJlLXRoZS1hcHBzLXByb21pc2luZy10by1oZWxwLw",
-      "title": "The best apps to make new friends right now",
-      "summary": "We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.",
-      "url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T20:00:00.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEthbmUgd2lucyBCQkMgU3BvcnRzIFBlcnNvbmFsaXR5IG9mIHRoZSBZZWFyIDIwMjZ8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2N3ZzdsbTk5MjRreW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Kane wins BBC Sports Personality of the Year 2026",
-      "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T19:42:44.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxDbGF1ZGUgdXNlcnPigJkgYmlnZ2VzdCByZXF1ZXN0IGlzIEFJIHNhZmV0eXxodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTMvY2xhdWRlLXVzZXJzLWJpZ2dlc3QtcmVxdWVzdC1pcy1haS1zYWZldHkv",
-      "title": "Claude users’ biggest request is AI safety",
-      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T19:33:17.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfEZhbWlseSBvZiBjaGVmIGtpbGxlZCBpbiBOWUMgc3Vid2F5IGF0dGFjayBjYWxscyBmb3IgdW5pdHkgYXMgcmFsbGllcyBob25vdXIgaGltIGFjcm9zcyBVU3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jOW43MG4xajMybTZvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
-      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of Liang Jie Cai, also known as Jacky.",
-      "url": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T19:22:18.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfEEgeWVhciBvbiBmcm9tIEJvbmRpIHNob290aW5nLCBhIGRpdmlkZWQgQXVzdHJhbGlhIGxvb2tzIGZvciBob3BlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2MzZHgxZTRsOTl5bm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "A year on from Bondi shooting, a divided Australia looks for hope",
-      "summary": "Australia's image of itself - a harmonious, safe nation - remains shattered by the tragedy.",
-      "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T19:02:42.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fFRheWxvciBob25vdXJlZCB3aXRoIExpZmV0aW1lIEFjaGlldmVtZW50IGF3YXJkfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9ib3hpbmcvYXJ0aWNsZXMvY2p2ZzIwNWRuNWUybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Taylor honoured with Lifetime Achievement award",
-      "summary": "Former boxer Katie Taylor is presented with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T18:56:38.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxUaGUgcXVpZXQgREMgb3V0Zml0IHRoYXQgaGVscGVkIGNyYWNrIG9wZW4gTWVnYXNwZWVkIHNheXMgaXTigJlzIOKAmGp1c3QgdGhlIHRpcCBvZiB0aGUgaWNlYmVyZ-KAmXxodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTMvdGhlLXF1aWV0LWRjLW91dGZpdC10aGF0LWhlbHBlZC1jcmFjay1vcGVuLW1lZ2FzcGVlZC1zYXlzLWl0cy1qdXN0LXRoZS10aXAtb2YtdGhlLWljZWJlcmcv",
-      "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
-      "summary": "A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.",
-      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T18:46:34.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfElzcmFlbCdzIG5ldyBmb3JlaWduIG1pbmlzdGVyIHNheXMgc3VmZmVyaW5nIG9mIEdhemFucyBpcyAnaHVtYW4gdHJhZ2VkeSd8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzZwOWQzbjc5ODFybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
-      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T18:45:13.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fENoYXdpbmdhIHZvdGVkIEJCQyBXb21lbidzIEZvb3RiYWxsZXIgb2YgdGhlIFllYXJ8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2FydGljbGVzL2NxdmcyMG12Mmw3dm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Chawinga voted BBC Women's Footballer of the Year",
-      "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
-      "url": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-13T18:35:22.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxUZWNoQ3J1bmNoIE1vYmlsaXR5OiBSaXZpYW7igJlzIGJpZyBhdXRvbm9teSBiZXQgaXMgc3RhcnRpbmcgdG8gcGF5IG9mZnxodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTMvdGVjaGNydW5jaC1tb2JpbGl0eS1yaXZpYW5zLWJpZy1hdXRvbm9teS1iZXQtaXMtc3RhcnRpbmctdG8tcGF5LW9mZi8",
-      "title": "TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T17:05:00.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFRWIGFjdG9yIExlZSBNYWpvcnMgZGllcyBhZ2VkIDg3fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NxeDJ3em5lMHY0N28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "TV actor Lee Majors dies aged 87",
-      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T16:43:12.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxUaGVyZeKAmXMgbW9yZSB0byB0aGUgQUkgdmlraW5nIHNsb3AgdGhhdOKAmXMgY2lyY3VsYXRpbmcgdGhlIGludGVybmV0fGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMy90aGVyZXMtbW9yZS10by10aGUtYWktdmlraW5nLXNsb3AtdGhhdHMtY2lyY3VsYXRpbmctdGhlLWludGVybmV0Lw",
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T16:00:00.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxSZXNlYXJjaGVycyBmb3VuZCB0aGF0IHZpZGVvIGdhbWVzIGxpa2UgVGV0cmlzIGNhbiBoaW5kZXIgQUkgY3liZXJhdHRhY2tzfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMy9yZXNlYXJjaGVycy1mb3VuZC10aGF0LXZpZGVvLWdhbWVzLWxpa2UtdGV0cmlzLWNhbi1oaW5kZXItYWktY3liZXJhdHRhY2tzLw",
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-13T15:00:00.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFJlcHVibGljYW5zIHdpbiBsYXN0IHR3byBIb3VzZSBzZWF0cyBvZiBtaWR0ZXJtcyBmb2xsb3dpbmcgTG91aXNpYW5hIHJ1bm9mZnN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2t5ODZlODV5MXAybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
-      "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-      "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T11:33:40.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFNtb2tlIHJpc2VzIGZyb20gc2l0ZSBvZiBTZXJiaWEgYmxhc3QgYXMgY2F1c2UgcmVtYWlucyB1bmNsZWFyfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL3ZpZGVvcy9jcTM5Z21rMDl3azdvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-      "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T10:38:08.000Z"
-    },
-    {
       "id": "QkJDIEJ1c2luZXNzfFBhbGFjZSB3YXJuaW5nIG92ZXIgQW5kcmV3IGJhbmtlcnMnIE5vcnRoIEtvcmVhIGxpbmtzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2M2NGdueXozcnllcG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
       "title": "Palace warning over Andrew bankers' North Korea links",
       "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
@@ -487,24 +631,6 @@
       "source": "BBC Business",
       "category": "business",
       "publishedAt": "2026-12-13T06:01:25.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfCdNeSB3b3JsZCBmZWxsIGFwYXJ0JyAtIEN1YmFuIG1pZ3JhbnQgZGVwb3J0ZWQgYnkgVVMgdG8gQ2VudHJhbCBBZnJpY2FuIFJlcHVibGljfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL3ZpZGVvcy9jcTRnbjYzcDJkMzVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-      "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they have no ties to.",
-      "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T04:13:21.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfENhbmFkYSBhbmQgSW5kaWEgd2lsbCBjdXQgb3IgZWxpbWluYXRlIG1vc3QgYmlsYXRlcmFsIHRhcmlmZnMsIENhcm5leSBzYXlzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NxcDlkZWVybHJnZG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
-      "summary": "Leaders for the two countries say they have successfully concluded negotiations on a trade deal.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-13T03:36:30.000Z"
     },
     {
       "id": "QkJDIEJ1c2luZXNzfEhvdyB0byBrZWVwIHlvdXIgcGFyY2VscyBzYWZlIGZyb20gdGhpZXZlcyBhaGVhZCBvZiBDaHJpc3RtYXN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY204eDAyOHY1bDJ5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
@@ -525,96 +651,6 @@
       "publishedAt": "2026-12-13T00:27:57.000Z"
     },
     {
-      "id": "QkJDIEJ1c2luZXNzfEEgwqMyMiBwaWdlb24gY2FwIHJldmVhbHMgaG93IEJyaXRhaW4ncyBtdXNldW1zIGFyZSBjaGFuZ2luZyAtIGFuZCBlbWJyYWNpbmcgJ3ZpYmVzJ3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jdzgwODIwZzJwcGtvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-      "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-      "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-13T00:03:30.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfDUwMCBhcHBsaWNhdGlvbnMgYW5kIG5vIGx1Y2s6IEEgdG9wIHN0dWRlbnQncyBiYXR0bGUgdG8gZmluZCBhIGpvYiBpbiBDaGluYXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jcnd5NGtnazlxMzJvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "500 applications and no luck: A top student's battle to find a job in China",
-      "summary": "For Chinese graduates, the belief that degrees will lead to a better life is crumbling in a slowing economy.",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-12T22:59:55.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxCcm9va2x5buKAmXMgUGlvbmVlciBXb3JrcyBzYXlzIGl04oCZcyDigJhkZWVwbHkgc29ycnnigJkgZm9yIGhvc3RpbmcgUGFsYW50aXIgcGFydHl8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2Jyb29rbHlucy1waW9uZWVyLXdvcmtzLXNheXMtaXRzLWRlZXBseS1zb3JyeS1mb3ItaG9zdGluZy1wYWxhbnRpci1wYXJ0eS8",
-      "title": "Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party",
-      "summary": "Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.",
-      "url": "https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T22:10:44.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxHb29nbGUgbWF5IGhhdmUgcGF1c2VkIGl0cyB3b3JrIHdpdGggZGF0YSBsYWJlbGluZyBzdGFydHVwIE1lcmNvcnxodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTIvZ29vZ2xlLW1heS1oYXZlLXBhdXNlZC1pdHMtd29yay13aXRoLWRhdGEtbGFiZWxpbmctc3RhcnR1cC1tZXJjb3Iv",
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T20:50:56.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxEb25lIG9ic2Vzc2luZyBvdmVyIFNwb3RpZnkgV3JhcHBlZD8gTWVldCB0aGUgY29weWNhdHN8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL2RvbmUtb2JzZXNzaW5nLW92ZXItc3BvdGlmeS13cmFwcGVkLW1lZXQtdGhlLWNvcHljYXRzLw",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "summary": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-      "url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T20:00:00.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxDYW4gUml2aWFu4oCZcyBhZHZlbnR1cm91cyBzcGlyaXQgc3Vydml2ZSB0aGUgcm9ib3RheGkgZXJhP3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTIvY2FuLXJpdmlhbnMtYWR2ZW50dXJvdXMtc3Bpcml0LXN1cnZpdmUtdGhlLXJvYm90YXhpLWVyYS8",
-      "title": "Can Rivian’s adventurous spirit survive the robotaxi era?",
-      "summary": "Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.",
-      "url": "https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T18:06:17.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxFeC1PcGVuQUkgYW5kIEFudGhyb3BpYyBzYWZldHkgaW5zaWRlcnMgdHVybiB0byBsYXdtYWtlcnMgdG8gcmVpbiBpbiBmb3JtZXIgZW1wbG95ZXJzfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMi9leC1vcGVuYWktYW5kLWFudGhyb3BpYy1zYWZldHktaW5zaWRlcnMtdHVybi10by1sYXdtYWtlcnMtdG8tcmVpbi1pbi1mb3JtZXItZW1wbG95ZXJzLw",
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T18:00:00.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxPcGVuQUkgcmVwb3J0ZWRseSBzZWVzIG1ham9yIHJldmVudWUgc2xvd2Rvd258aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzEyL29wZW5haS1yZXBvcnRlZGx5LXNlZXMtbWFqb3ItcmV2ZW51ZS1zbG93ZG93bi8",
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T17:27:55.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxUaGUgYmVzdCBhcHBzIGZvciB0cmFja2luZyB5b3VyIHJlYWRpbmcgYW5kIGRpc2NvdmVyaW5nIG5ldyBib29rc3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMTIvNS1iZXN0LWFwcHMtdHJhY2stcmVhZGluZy1kaXNjb3Zlci1uZXctYm9va3Mv",
-      "title": "The best apps for tracking your reading and discovering new books",
-      "summary": "There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.",
-      "url": "https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T16:35:55.000Z"
-    },
-    {
-      "id": "VGVjaENydW5jaHxTa3lsaWdodCBCdWRkeSBpcyBhIGtpZC1mcmllbmRseSBnYWRnZXQgdGhhdCB0dXJucyBjaG9yZXMgYW5kIHJvdXRpbmVzIGludG8gYSBnYW1lfGh0dHBzOi8vdGVjaGNydW5jaC5jb20vMjAyNi8xMi8xMi9za3lsaWdodC1idWRkeS1pcy1hLWtpZC1mcmllbmRseS1nYWRnZXQtdGhhdC10dXJucy1jaG9yZXMtYW5kLXJvdXRpbmVzLWludG8tYS1nYW1lLw",
-      "title": "Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game",
-      "summary": "Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.",
-      "url": "https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/",
-      "source": "TechCrunch",
-      "category": "technology",
-      "publishedAt": "2026-12-12T16:12:00.000Z"
-    },
-    {
       "id": "QkJDIEJ1c2luZXNzfFJ5YW5haXIgYW5kIEpldDIgaGl0IGJ5IGRhdGEgYnJlYWNoIG9uIDU3NSwwMDAgcGFzc2VuZ2Vyc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jd2drbDQ3ZGpuMzVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
       "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
@@ -622,15 +658,6 @@
       "source": "BBC Business",
       "category": "business",
       "publishedAt": "2026-12-12T11:14:55.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfExlZ28gb3duZXIgc2V0IHRvIHRha2Ugb3ZlciBVSyB0aGVtZSBwYXJrIGdpYW50fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtbjUwbnJ3eWtld28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Lego owner set to take over UK theme park giant",
-      "summary": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-12T07:25:38.000Z"
     },
     {
       "id": "QkJDIEJ1c2luZXNzfEplbnNlbiBIdWFuZyB3YXMgdW5zdXJlIGlmIGhlIGhhZCBzZWN1cml0eSBjbGVhcmFuY2UuIEhvdyBpcyB0aGF0IHBvc3NpYmxlP3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jM3FqNTFnd3d2MmVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -669,22 +696,13 @@
       "publishedAt": "2026-12-11T16:02:35.000Z"
     },
     {
-      "id": "QkJDIEJ1c2luZXNzfE9pbCBwcmljZSBmYWxscyB0byBsb3dlc3Qgc2luY2UgQXVndXN0IG9uIFVTLUlyYW4gd2FyIHBlYWNlIGhvcGVzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2MzdmcycXkydjg1N28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "id": "QkJDIFRlY2hub2xvZ3l8T2lsIHByaWNlIGZhbGxzIHRvIGxvd2VzdCBzaW5jZSBBdWd1c3Qgb24gVVMtSXJhbiB3YXIgcGVhY2UgaG9wZXN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzN2ZzJxeTJ2ODU3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
+      "source": "BBC Technology",
+      "category": "technology",
       "publishedAt": "2026-12-11T13:53:36.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfERyaXZlcnMgY2hhcmdlZCB1cCB0byAxMnAgbW9yZSBwZXIgbGl0cmUgZm9yIHBldHJvbCBpbiAnYmxhY2tzcG90cyd8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2t5OTdydndkOWV5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "url": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-11T13:47:05.000Z"
     },
     {
       "id": "QkJDIFRlY2hub2xvZ3l8SHVhbmcgdGVzdGltb255IGFuZ2VycyBVUyBsYXdtYWtlcnMgZGVzcGl0ZSB2b3cgdG8gb3ZlcmhhdWwgTnZpZGlhJ3MgY2hpcCBzYWxlc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jbWdscjMxcDd3ODdvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -696,15 +714,6 @@
       "publishedAt": "2026-12-11T11:15:53.000Z"
     },
     {
-      "id": "QkJDIEJ1c2luZXNzfFVLIGVjb25vbXkgc3RhbGxzIGluIE9jdG9iZXIgYnV0IG92ZXJhbGwgZ3Jvd3RoIHJvYnVzdHxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jMzRnbnlydmV4enBvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "UK economy stalls in October but overall growth robust",
-      "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
-      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-11T10:07:51.000Z"
-    },
-    {
       "id": "QkJDIFRlY2hub2xvZ3l8V2hvIGlzIFRpbWUgUGVyc29uIG9mIFRoZSBZZWFyIERhcmlvIEFtb2RlaT98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzZkNzF3MHYxMDMwbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
       "title": "Who is Time Person of The Year Dario Amodei?",
       "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
@@ -712,42 +721,6 @@
       "source": "BBC Technology",
       "category": "technology",
       "publishedAt": "2026-12-11T04:44:15.000Z"
-    },
-    {
-      "id": "QkJDIFRlY2hub2xvZ3l8V2h5IHBhY2thZ2luZyBpcyBiZWNvbWluZyBjb2xsZWN0YWJsZXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jdjRnMTcxejBlOTlvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Why packaging is becoming collectable",
-      "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "publishedAt": "2026-12-11T00:02:31.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfEZyb20gQ2hyaXN0bWFzIHBhcnRpZXMgdG8gbGVhdmluZyBkb3M6IFNob3VsZCB5b3UgYWx3YXlzIGdvIHRvIHdvcmsgc29jaWFscz98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY202Mnk5NDVnNTJ3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "From Christmas parties to leaving dos: Should you always go to work socials?",
-      "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-      "url": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-11T00:01:36.000Z"
-    },
-    {
-      "id": "QkJDIFRlY2hub2xvZ3l8QUkgZmlybXMgd2FudCBBdXN0cmFsaWEgdG8gY2hhbmdlIGNvcHlyaWdodCBsYXdzIC0gYXJ0aXN0cyBhcmUgY3J5aW5nIGZvdWx8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3E5dndqcjRtcmdrbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "publishedAt": "2026-12-10T19:28:58.000Z"
-    },
-    {
-      "id": "QkJDIFRlY2hub2xvZ3l8Q2hhdEdQVCBzcG90cyBtYW4gaXMgaGF2aW5nIHN0cm9rZSBpbiBjaGF0IGFib3V0IHRlY2ggc3VwcG9ydHxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9ja3BkdzN6enZnMjZvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "publishedAt": "2026-12-10T16:09:02.000Z"
     },
     {
       "id": "QkJDIFRlY2hub2xvZ3l8VGVjaCBMaWZlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zb3VuZHMvcGxheS93M2N0OGp5ej9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
