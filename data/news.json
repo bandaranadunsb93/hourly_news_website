@@ -1,33 +1,294 @@
 {
-  "updatedAt": "2026-12-31T02:02:09.620Z",
-  "total": 83,
+  "updatedAt": "2026-12-31T09:58:40.136Z",
+  "total": 95,
   "articles": [
     {
-      "id": "QkJDIEJ1c2luZXNzfEF1c3RyYWxpYW4gc3VwZXJtYXJrZXQgZ2lhbnQgV29vbHdvcnRocyBzYXlzIGN5YmVyLWF0dGFjayBjb3N0IGl0ICQ2NDdtfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtOTMzZ2c4ZHdsMm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "id": "QkJDIFdvcmxkfERvemVucyBmZWFyZWQgZGVhZCBhZnRlciBhdmFsYW5jaGUgYnVyaWVzIEthc2htaXIgdmlsbGFnZXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jd2x5eThkZXhrZTNvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T09:34:08.000Z"
+    },
+    {
+      "id": "QkJDIEJ1c2luZXNzfEhvdXNlaG9sZCBlbmVyZ3kgYmlsbHMgZm9yZWNhc3QgdG8gZmFsbCBpbiBzcHJpbmcgLSBidXQgYnkganVzdCAxJXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jcjFlZWdkZGc2ZXdvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
       "category": "business",
-      "publishedAt": "2026-12-31T01:52:39.000Z"
+      "publishedAt": "2026-12-31T09:21:59.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxHdWF0ZW1hbGEgcmVjZWl2ZXMgZmluYWwgVVMgZGVwb3J0ZWVzIGFzIDczLDAwMCByZXR1cm4gaW4gMjAyNnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMzEvZ3VhdGVtYWxhLXJlY2VpdmVzLWZpbmFsLXVzLWRlcG9ydGVlcy1hcy03MzAwMC1yZXR1cm4taW4tMjAyNj90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "summary": "Guatemala receives final US deportees as 73,000 return in 2026",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T09:14:17.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxMSVZFOiBBYm91dCA2MCBmZWFyZWQgZGVhZCBhcyBhdmFsYW5jaGUgaGl0cyBJbmRpYS1hZG1pbmlzdGVyZWQgS2FzaG1pcnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvbGl2ZWJsb2cvMjAyNi8xMi8zMS9saXZlLWFib3V0LTYwLWZlYXJlZC1kZWFkLWFzLWF2YWxhbmNoZS1oaXRzLWluZGlhLWFkbWluaXN0ZXJlZC1rYXNobWlyP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
+      "summary": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T09:03:59.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fENhbiB5b3UgYmVhdCBCQkMgU3BvcnQncyBidW1wZXIgc3BvcnRzIHF1aXogb2YgMjAyNj98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2FydGljbGVzL2M2amVlMjVsZWprd28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-31T09:00:18.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxPaWwgcHJpY2VzIHNwaWtlIGFmdGVyIHJlcG9ydHMgVHJ1bXAgY29uc2lkZXJpbmcgbmV3IHN0cmlrZXMgb24gSXJhbnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL2Vjb25vbXkvMjAyNi8xMi8zMS9vaWwtcHJpY2VzLXNwaWtlLWFmdGVyLXJlcG9ydHMtdHJ1bXAtY29uc2lkZXJpbmctbmV3LXN0cmlrZXMtb24taXJhbj90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+      "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:39:21.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxIZXpib2xsYWggcHJvdGVzdGVycyBibG9jayByb2FkcyBuZWFyIExlYmFub27igJlzIGNlbnRyYWwgYmFua3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMS9oZXpib2xsYWgtcHJvdGVzdGVycy1ibG9jay1yb2Fkcy1uZWFyLWxlYmFub25zLWNlbnRyYWwtYmFuaz90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+      "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:36:54.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEN1YmFucyB0ZWxsIEJCQyBpbiBIYXZhbmEgdGhleSB3YW50IGxpdmVzIHRvIGltcHJvdmUgYnV0IHF1ZXN0aW9uIHdoZXRoZXIgVVMgc3RyaWtlcyB3aWxsIGhlbHB8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3J2Z2c4cXhxbjV3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:35:33.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxEb3plbnMga2lsbGVkIGFmdGVyIHRvdXIgYnVzIHBsdW5nZXMgZG93biBzbG9wZSBpbiBUdXJraXllfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8zMS9kb3plbnMta2lsbGVkLWFmdGVyLXRvdXItYnVzLXBsdW5nZXMtZG93bi1zbG9wZS1pbi10dXJraXllP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+      "summary": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:30:17.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfE5pZ2VyaWFuIHNpbmdlciBTZXlpIFZpYmV6IGFwb2xvZ2lzZXMgdG8gZmFucyBhZnRlciBjb25jZXJ0IG5vLXNob3cgc3BhcmtzIGRlYWRseSByYW1wYWdlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtMHJyemsyOHcxa28_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:27:19.000Z"
+    },
+    {
+      "id": "QkJDIEJ1c2luZXNzfEJldDM2NSBib3NzIGdldHMgwqMyNzZtIHBheW91dCBidXQgcHJvZml0cyBmYWxsfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2N3OHJyZ3ZlcGw1em8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "category": "business",
+      "publishedAt": "2026-12-31T08:11:04.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxBbCBKYXplZXJhIG1vdXJucyBjYW1lcmFtYW4gRWx0YXlpYiBIYXNzYW4ga2lsbGVkIGluIFN1ZGFuIHN0cmlrZXxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMzEvYWwtamF6ZWVyYS1tb3VybnMtY2FtZXJhbWFuLWVsdGF5aWItaGFzc2FuLWtpbGxlZC1pbi1zdWRhbi1zdHJpa2U_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "summary": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T08:06:57.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fE1leGljbywgTWFkcmlkIGFuZCBNYWNjbGVzZmllbGQgLSBCQkMgU3BvcnQncyAyMDI2IGZvb3RiYWxsIGhpZ2hsaWdodHN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2NrcmVlanJ6cnJuem8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-31T07:56:20.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxVcGhlYXZhbCBpbiBsaXRlcmFyeSB3b3JsZCBhcyBvbmxpbmUgc2xldXRocyBodW50IGZvciBBSS1nZW5lcmF0ZWQgd29ya3N8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9lY29ub215LzIwMjYvMTIvMzEvdXBoZWF2YWwtaW4tbGl0ZXJhcnktd29ybGQtYXMtb25saW5lLXNsZXV0aHMtaHVudC1mb3ItYWktZ2VuZXJhdGVkLXdvcmtzP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+      "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:55:36.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxEb3plbnMgZmVhcmVkIGRlYWQgYXMgYXZhbGFuY2hlIGhpdHMgSW5kaWEtYWRtaW5pc3RlcmVkIEthc2htaXLigJlzIHZpbGxhZ2V8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMzEvaGVhdmllc3Qtc25vd2ZhbGwtaW4tZGVjYWRlcy1raWxscy1hdC1sZWFzdC0yNS1wZW9wbGUtaW4ta2FzaG1pcj90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+      "summary": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:46:48.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxXaG8gY2FuIGhvbGQgdGhlIFVTIGFjY291bnRhYmxlIGZvciB0aGUgSGF2YW5hIHN0cmlrZT98aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9vcGluaW9ucy8yMDI2LzEyLzMxL3doby1jYW4taG9sZC10aGUtdXMtYWNjb3VudGFibGUtZm9yLXRoZS1oYXZhbmEtc3RyaWtlP3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Who can hold the US accountable for the Havana strike?",
+      "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+      "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:24:23.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfFRydW1wIHNpZ25zIGxlZ2lzbGF0aW9uIHRvIGJhbiBDaGluZXNlIGNhcnMgZnJvbSBVUyBtYXJrZXR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3I2MjJ4ZzN4OXo5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:20:23.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxCdXMgY3Jhc2ggaW4gZWFzdGVybiBUdXJraXllIGtpbGxzIGF0IGxlYXN0IDIzIHBlb3BsZSwgaW5qdXJlcyAyNXxodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMS9idXMtY3Jhc2gtaW4tZWFzdGVybi10dXJraXllLWtpbGxzLWF0LWxlYXN0LTIzLXBlb3BsZS1pbmp1cmVzLTI1P3RyYWZmaWNfc291cmNlPXJzcw",
+      "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+      "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:17:31.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxPbiB0aGUgc3RyZWV0cyBvZiBTdWRhbiwgaG9wZXMgb2YgdW5pdHkgZmFkZSBhcyB3YXIgYmFycmVscyBpbnRvIDIwMjd8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMzEvb24tdGhlLXN0cmVldHMtb2Ytc3VkYW4taG9wZXMtb2YtdW5pdHktZmFkZS1hcy13YXItYmFycmVscy1pbnRvLTIwMjc_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+      "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:14:10.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxNYW4gVW5pdGVkIGVuZCB5ZWFyIG9uIGEgaGlnaCBhcyBjb25maWRlbmNlIHJldHVybnMgd2l0aCBiYWNrLXRvLWJhY2sgd2luc3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL3Nwb3J0cy8yMDI2LzEyLzMxL21hbmNoZXN0ZXItdW5pdGVkLXN1bmRlcmxhbmQtcmFzaGZvcmQtZmVybmFuZGVzLXBvY2hldHRpbm8tbmV3LXllYXItY29uZmlkZW5jZT90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Man United end year on a high as confidence returns with back-to-back wins",
+      "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:10:20.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxTaGFtYW5zIGluIFBlcnUgdXJnZSBwZWFjZSwgd2FybiBvZiBuYXR1cmFsIGRpc2FzdGVycyBpbiAyMDI3fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8zMS9zaGFtYW5zLWluLXBlcnUtdXJnZS1wZWFjZS13YXJuLW9mLW5hdHVyYWwtZGlzYXN0ZXJzLWluLTIwMjc_dHJhZmZpY19zb3VyY2U9cnNz",
+      "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+      "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T07:07:48.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxDYXBlIFZlcmRlLCBBbnRvbmVsbGksIFZhbGt5cmllcyBhbmQgbW9yZTogVG9wIHNpeCBzcG9ydHMgbW9tZW50cyBvZiAyMDI2fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vc3BvcnRzLzIwMjYvMTIvMzEvYW50b25lbGxpLWNhcGUtdmVyZGUtdmFsa3lyaWVzLXNhd2Utb2x5bXBpY3MtdG9wLW1vbWVudHMtMjAyNj90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
+      "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
+      "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T06:56:22.000Z"
+    },
+    {
+      "id": "QWwgSmF6ZWVyYXxUcnVtcCBzaWducyBvcmRlciBiYW5uaW5nIG1vbmV5IHRyYW5zZmVycyB0byBTb21hbGlhIGZyb20gb3IgdGhyb3VnaCBVU3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMS90cnVtcC1zaWducy1vcmRlci1iYW5uaW5nLW1vbmV5LXRyYW5zZmVycy10by1zb21hbGlhLWZyb20tb3ItdGhyb3VnaC11cz90cmFmZmljX3NvdXJjZT1yc3M",
+      "title": "Trump signs order banning money transfers to Somalia from or through US",
+      "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
+      "source": "Al Jazeera",
+      "category": "world",
+      "publishedAt": "2026-12-31T06:53:03.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfE5ldyB5ZWFyIGNlYXNlZmlyZSBiZXR3ZWVuIFJ1c3NpYSBhbmQgVWtyYWluZSBhcHBlYXJzIHRvIGJlIGhvbGRpbmd8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2t6NjZkeHF3dnF5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
+      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T06:49:42.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEZvcm1lciBMaWJlcmlhIHZpY2UtcHJlc2lkZW50IG9yZGVyZWQgYmFjayB0byBwcmlzb24gb3ZlciBkcnVnIGNoYXJnZXN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3JwZGR6anpuajR5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T06:48:52.000Z"
+    },
+    {
+      "id": "QkJDIFdvcmxkfEFsIEphemVlcmEgY2FtZXJhbWFuIGtpbGxlZCBpbiBkcm9uZSBzdHJpa2Ugb24gaG90ZWwgaW4gU3VkYW58aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3cwa2t4M2dkZ3o0bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "category": "world",
+      "publishedAt": "2026-12-31T06:32:41.000Z"
+    },
+    {
+      "id": "QkJDIFNwb3J0fFRyaWJlIGNvdWxkIGhhdmUgbG9zdCBzb21lIHNpZ2h0IGluIHJpZ2h0IGV5ZSB3aXRob3V0IENocmlzdG1hcyBvcGVyYXRpb258aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2NyaWNrZXQvYXJ0aWNsZXMvY2p6eHgxNTBycnB3bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-31T06:23:35.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYeKAmXMgTmF0aW9ucyBUcnVzdCBCYW5rIHJhaXNlcyBSczEzLjg3Ym4gaW4gcmlnaHRzIGlzc3VlfGh0dHBzOi8vZWNvbm9teW5leHQuY29tL3NyaS1sYW5rYXMtbmF0aW9ucy10cnVzdC1iYW5rLXJhaXNlcy1yczEzLTg3Ym4taW4tcmlnaHRzLWlzc3VlLTI5NDIyNC8",
+      "title": "Sri Lanka’s Nations Trust Bank raises Rs13.87bn in rights issue",
+      "summary": "Will strengthen the bank's Common Equity Tier 1 capital base and support loan book expansion following HSBC acquisition",
+      "url": "https://economynext.com/sri-lankas-nations-trust-bank-raises-rs13-87bn-in-rights-issue-294224/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-31T05:30:42.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBzdG9ja3MgdHJlbmQgaGlnaGVyIGluIGVhcmx5IHRyYWRlLCBBU1BJIGdhaW5zIDQzIHBvaW50c3xodHRwczovL2Vjb25vbXluZXh0LmNvbS9zcmktbGFua2Etc3RvY2tzLXRyZW5kLWhpZ2hlci1pbi1lYXJseS10cmFkZS1hc3BpLWdhaW5zLTQzLXBvaW50cy0yOTQyMTcv",
+      "title": "Sri Lanka stocks trend higher in early trade, ASPI gains 43 points",
+      "summary": "Market turnover was 37.55 million rupees. Diversified Financials led turnover with 11.7 million rupees.",
+      "url": "https://economynext.com/sri-lanka-stocks-trend-higher-in-early-trade-aspi-gains-43-points-294217/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-31T04:49:23.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBydXBlZSBhdCAzMzMuOTUvMzM0LjI1IHRvIFVTIGRvbGxhciBzcG90LCBib25kIHlpZWxkcyBzdGVhZHl8aHR0cHM6Ly9lY29ub215bmV4dC5jb20vc3JpLWxhbmthLXJ1cGVlLWF0LTMzMy05NS0zMzQtMjUtdG8tdXMtZG9sbGFyLXNwb3QtYm9uZC15aWVsZHMtc3RlYWR5LTI5NDIwNy8",
+      "title": "Sri Lanka rupee at 333.95/334.25 to US dollar spot, bond yields steady",
+      "summary": "Bond yields were steady, dealers said.",
+      "url": "https://economynext.com/sri-lanka-rupee-at-333-95-334-25-to-us-dollar-spot-bond-yields-steady-294207/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-31T03:59:45.000Z"
     },
     {
       "id": "QkJDIFdvcmxkfENhbGlmb3JuaWEncyBSb3NlIFBhcmFkZSBwb3N0cG9uZWQgZm9yIGZpcnN0IHRpbWUgZXZlciBvdmVyIHJlbGVudGxlc3Mgc3Rvcm18aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY20ya2t2ZDM1ZGxkbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-31T01:34:18.000Z"
+      "publishedAt": "2026-12-31T02:19:56.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxVTiBjYWxscyBmb3Ig4oCYdXJnZW50IGFjdGlvbuKAmSBvdmVyIEN1YmEgb3Bwb3NpdGlvbiBsZWFkZXLigJlzIGRldGVudGlvbnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMS91bi1jYWxscy1mb3ItdXJnZW50LWFjdGlvbi1vdmVyLWN1YmEtb3Bwb3NpdGlvbi1sZWFkZXJzLWRldGVudGlvbj90cmFmZmljX3NvdXJjZT1yc3M",
-      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
-      "summary": "Following the US strikes, rights groups report a surge in dissident arrests and surveillance under the Cuban government.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
-      "source": "Al Jazeera",
+      "id": "QkJDIFdvcmxkfFdvb2x3b3J0aHMgc2F5cyBjeWJlci1hdHRhY2sgY29zdCB0aGUgQXVzdHJhbGlhbiBzdXBlcm1hcmtldCBnaWFudCAkNjQ3bXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jbTkzM2dnOGR3bDJvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
+      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
       "category": "world",
-      "publishedAt": "2026-12-31T01:25:51.000Z"
+      "publishedAt": "2026-12-31T01:52:39.000Z"
     },
     {
       "id": "QkJDIFdvcmxkfEJpc2hvcCBzYXlzIG1vcmUgdGhhbiAzMCBDaHJpc3RpYW5zIGJlaGVhZGVkIGluIE1vemFtYmlxdWV8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY20zdnZ3cTMwdngybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
@@ -46,24 +307,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-31T00:58:09.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxJc3JhZWxpIGRyb25lIHN0cmlrZXMgU3lyaWFuIHBhc3NlbmdlciBidXMgaW4gbm9ydGggTGViYW5vbnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMzEvYWplLW9ubC1uZl9pc3JhZWxpLWRyb25lLXN0cmlrZXMtc3lyaWFuLWJ1cy1pbi1ub3J0aC1sZWJhbm9uLTMwMTIyNj90cmFmZmljX3NvdXJjZT1yc3M",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "summary": "An Israeli drone struck a Syrian passenger bus in northern Lebanon, allegedly carrying weapons destined for Hezbollah.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-31T00:45:45.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxBbCBKYXplZXJhIGNhbWVyYW1hbiBraWxsZWQgaW4gZHJvbmUgc3RyaWtlIG9uIGhvdGVsIGluIGVhc3Rlcm4gU3VkYW58aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMzEvYWwtamF6ZWVyYS1jYW1lcmFtYW4ta2lsbGVkLWluLWRyb25lLXN0cmlrZS1vbi1ob3RlbC1pbi1lYXN0ZXJuLXN1ZGFuP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
-      "summary": "This is a breaking news story.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-31T00:40:46.000Z"
     },
     {
       "id": "QkJDIFNwb3J0fFdobyBoYXMgbWFkZSBUcm95J3MgUHJlbWllciBMZWFndWUgdGVhbSBvZiB0aGUgd2Vlaz98aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL2FydGljbGVzL2NtcTU1d3p4MHZneW8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
@@ -102,42 +345,6 @@
       "publishedAt": "2026-12-31T00:06:24.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxXaHkgZG9lcyBHYWRhcmlmIG1hdHRlciBpbiBTdWRhbuKAmXMgd2FyP3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMS93aHktZG9lcy1nYWRhcmlmLW1hdHRlci1pbi1zdWRhbnMtd2FyP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "summary": "Its farms, grain reserves and border location give Gadarif major economic and military importance.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-31T00:06:23.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxIb25nIEtvbmcgbGlnaHRzIHVwIHNraWVzIHdpdGggaXRzIGxhcmdlc3QtZXZlciBkcm9uZSBzaG93fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vbmV3c2ZlZWQvMjAyNi8xMi8zMS9ob25nLWtvbmctbGlnaHRzLXVwLXNraWVzLXdpdGgtaXRzLWxhcmdlc3QtZXZlci1kcm9uZS1zaG93P3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Hong Kong lights up skies with its largest-ever drone show",
-      "summary": "Hong Kong staged a record 5,000 drones over the skies at Victoria Harbour waterfront.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/hong-kong-lights-up-skies-with-its-largest-ever-drone-show?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-31T00:00:45.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxJcmFuIHdhciBsaXZlOiBNb3JlIHRhbmtlcnMgY2F0Y2ggZmlyZSBhZnRlciBoaXR0aW5nIFN0cmFpdCBvZiBIb3JtdXogbWluZXN8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzL2xpdmVibG9nLzIwMjYvMTIvMzEvaXJhbi13YXItbGl2ZS1tb3JlLXRhbmtlcnMtY2F0Y2gtZmlyZS1hZnRlci1oaXR0aW5nLXN0cmFpdC1vZi1ob3JtdXotbWluZXM_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "summary": "More tankers catch fire after hitting mines in the Strait of Hormuz as Trump prepares to meet his team on Iran combat.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-31T00:00:00.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEFyc2VuYWwgdG9wLCBTcHVycyAxNXRoIGFnYWluIC0gaG93IGEgMjAyNiBQcmVtaWVyIExlYWd1ZSB0YWJsZSB3b3VsZCBsb29rfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9mb290YmFsbC9hcnRpY2xlcy9jcjYyMng3NHBnNnhvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
-      "title": "Arsenal top, Spurs 15th again - how a 2026 Premier League table would look",
-      "summary": "The Premier League is done for 2026 - but what would a league table for the calendar year look like?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr622x74pg6xo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-30T23:56:42.000Z"
-    },
-    {
       "id": "QkJDIFNwb3J0fEh1bXBocmllcyBwb3dlcnMgdGhyb3VnaCBhbmQgSm95Y2Ugd2lucyB0aHJpbGxlciB0byBjb21wbGV0ZSBsYXN0LWVpZ2h0IGxpbmUtdXB8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2RhcnRzL2FydGljbGVzL2Nta2dnZGcxNjkyMm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
       "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
       "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
@@ -156,15 +363,6 @@
       "publishedAt": "2026-12-30T23:45:38.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxJc3JhZWxpIHByZXNpZGVudCBjb25kZW1ucyByYWNpc20gYWZ0ZXIgYXR0YWNrcyBvbiBQYWxlc3RpbmlhbiBjaXRpemVuc3xodHRwczovL3d3dy5hbGphemVlcmEuY29tL25ld3MvMjAyNi8xMi8zMC9pc3JhZWxpLXByZXNpZGVudC1jb25kZW1ucy1yYWNpc20tYWZ0ZXItYXR0YWNrcy1vbi1wYWxlc3Rpbmlhbi1jaXRpemVucz90cmFmZmljX3NvdXJjZT1yc3M",
-      "title": "Israeli president condemns racism after attacks on Palestinian citizens",
-      "summary": "Herzog tells Palestinian citizens of Israel that there is ‘zero tolerance’ for racism in any form.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-president-condemns-racism-after-attacks-on-palestinian-citizens?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T23:29:19.000Z"
-    },
-    {
       "id": "QkJDIFNwb3J0fExpdmVycG9vbCBzY29yZSBmaXZlIGFzIHRoZXkgZmlnaHQgYmFjayB0byBiZWF0IDEwLW1hbiBWaWxsYXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2N4bHlsZGRlM2cyNG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
       "title": "Liverpool score five as they fight back to beat 10-man Villa",
       "summary": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is sent off in the first half.",
@@ -174,13 +372,13 @@
       "publishedAt": "2026-12-30T23:10:31.000Z"
     },
     {
-      "id": "QWwgSmF6ZWVyYXxMaXZlcnBvb2wgY29tZSBiYWNrIHRvIHJvdXQgMTAtbWFuIEFzdG9uIFZpbGxhIDUtMiBpbiB0aHJpbGxlcnxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3Nwb3J0cy8yMDI2LzEyLzMwL2xpdmVycG9vbC1jb21lLWJhY2stdG8tcm91dC0xMC1tYW4tYXN0b24tdmlsbGEtNS0yLWluLXRocmlsbGVyP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
-      "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings's dismissal late in the first half.",
-      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T22:46:57.000Z"
+      "id": "QkJDIFNwb3J0fE11c2V0dGkgYmVhdHMgRGpva292aWMgZm9yIMKjNS43bSBTaXggS2luZ3Mgd2lufGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC90ZW5uaXMvYXJ0aWNsZXMvY3FldnZkeGQzNzE5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
+      "title": "Musetti beats Djokovic for £5.7m Six Kings win",
+      "summary": "Italian Lorenzo Musetti beats veteran Novak Djokovic to win £5.7m in the Six Kings Slam exhibition tournament in Riyadh.",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqevvdxd3719o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "category": "sports",
+      "publishedAt": "2026-12-30T22:49:42.000Z"
     },
     {
       "id": "QkJDIFNwb3J0fE5vdHRpbmdoYW0gRm9yZXN0IGZpZ2h0IGJhY2sgdG8gc25hdGNoIGRyYXcgYWdhaW5zdCBOZXdjYXN0bGV8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL3Nwb3J0L2Zvb3RiYWxsL3ZpZGVvcy9jcWRqMTc3MHhseWVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -190,33 +388,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-30T22:42:19.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxIb3cgYXJlIEN1YmFucyByZWFjdGluZyB0byB0aGUgVVMgYXR0YWNrIG9uIEhhdmFuYT98aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLWFuYWx5c2lzLzIwMjYvMTIvMzAvaG93LWFyZS1jdWJhbnMtcmVhY3RpbmctdG8tdGhlLXVzLWF0dGFjay1vbi1oYXZhbmE_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T22:42:02.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fFJvZ2VycyBzY29yZXMgc3R1bm5lciBhcyBDaGVsc2VhIGFkZCB0byBJcHN3aWNoJ3Mgd29lc3xodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2NtMHJreHgwbDg1bm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-      "summary": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-30T22:36:52.000Z"
-    },
-    {
-      "id": "QkJDIFNwb3J0fEJyb29rcyBoZWxwcyBCb3VybmVtb3V0aCBiZWF0IENyeXN0YWwgUGFsYWNlIHRvIGVuZCB3aW5sZXNzIHJ1bnxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2NxOGo0a2tra3Jwem8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Brooks helps Bournemouth beat Crystal Palace to end winless run",
-      "summary": "David Brooks scores his first Premier League goal in 12 months to help Bournemouth beat Crystal Palace 2-0 at Selhurst Park in the Premier League, to end a run of seven games without a win across all competitions.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq8j4kkkkrpzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-30T22:33:08.000Z"
     },
     {
       "id": "QkJDIFNwb3J0fE1CRXMgZm9yIFdlc3RvbiwgU3RvZWNrZXIgYW5kIE5vcnJpcyBpbiBOZXcgWWVhciBIb25vdXJzfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zcG9ydC9hcnRpY2xlcy9jcmUzM2w0bGV5dnlvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -237,15 +408,6 @@
       "publishedAt": "2026-12-30T22:28:49.000Z"
     },
     {
-      "id": "QkJDIFNwb3J0fEJyZW50Zm9yZCBnZXQgYmFjayB0byB3aW5uaW5nIHdheXMgYWZ0ZXIgYmVhdGluZyBDb3ZlbnRyeXxodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2NrcmVnMTExMDE5cG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Brentford get back to winning ways after beating Coventry",
-      "summary": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Sport",
-      "category": "sports",
-      "publishedAt": "2026-12-30T22:28:43.000Z"
-    },
-    {
       "id": "QkJDIFNwb3J0fE1hbiBVdGQgYmVhdCBTdW5kZXJsYW5kIHRvIGVhcm4gY29uc2VjdXRpdmUgd2luc3xodHRwczovL3d3dy5iYmMuY28udWsvc3BvcnQvZm9vdGJhbGwvdmlkZW9zL2Nya2d2MDBlcTJ6Mm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
       "title": "Man Utd beat Sunderland to earn consecutive wins",
       "summary": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
@@ -253,78 +415,6 @@
       "source": "BBC Sport",
       "category": "sports",
       "publishedAt": "2026-12-30T22:28:36.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxTdWRhbiBwcmVzZW50cyBVTiB3aXRoIGV2aWRlbmNlIG9mIGRyb25lIGF0dGFja3MgZnJvbSBFdGhpb3BpYXxodHRwczovL3d3dy5hbGphemVlcmEuY29tL3ZpZGVvL25ld3NmZWVkLzIwMjYvMTIvMzAvMzAtMTItY2xpcC1zdWRhbi1hY2N1c2VzLWV0aGlvcGlhLXJzZi1hdHRhY2tzP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "summary": "Sudan's foreign minister has accused Ethiopia of allowing its territory to be used for attacks.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T21:48:32.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFNlY29uZCA0OC1ob3VyIGNlYXNlZmlyZSBiZXR3ZWVuIFVrcmFpbmUgYW5kIFJ1c3NpYSB0YWtlcyBlZmZlY3R8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY2t6NjZkeHF3dnF5bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T21:03:27.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXzigJhBIHNhZCwgc2ljayBqb2tl4oCZOiBTY2h1bWVyIHBpY2tzIHByby1Jc3JhZWwgRmV0dGVybWFuIGZvciB0b3AgU2VuYXRlIHBhbmVsfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzMwL2Etc2FkLXNpY2stam9rZS1zY2h1bWVyLXBpY2tzLXByby1pc3JhZWwtZmV0dGVybWFuLWZvci10b3Atc2VuYXRlLXBhbmVsP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
-      "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T21:02:50.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxXaWxsIHRoZSBVUyBzdHJpa2Ugb24gQ3ViYSBib2xzdGVyIENoaW5h4oCZcyBjbGFpbSBvbiBUYWl3YW4_fGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vdmlkZW8vaW5zaWRlLXN0b3J5LzIwMjYvMTIvMzAvd2lsbC10aGUtdXMtc3RyaWtlLW9uLWN1YmEtYm9sc3Rlci1jaGluYXMtY2xhaW0tb24tdGFpd2FuP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T21:00:10.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxMYXdtYWtlcnMgY2FsbCBvbiBJc3JhZWwgdG8gcmVsZWFzZSBQYWxlc3RpbmlhbiBVUyBjaXRpemVuIEhhdGVtIE1vaHRhc2VifGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzMwL2xhd21ha2Vycy1jYWxsLW9uLWlzcmFlbC10by1yZWxlYXNlLXBhbGVzdGluaWFuLXVzLWNpdGl6ZW4taGF0ZW0tbW9odGFzZWI_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
-      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T20:55:39.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxUaHJlZSBDb2xvbWJpYW4gc29sZGllcnMga2lsbGVkIGluIGRyb25lIGF0dGFja3MgYmxhbWVkIG9uIHJlYmVsIGdyb3VwfGh0dHBzOi8vd3d3LmFsamF6ZWVyYS5jb20vbmV3cy8yMDI2LzEyLzMwL3RocmVlLWNvbG9tYmlhbi1zb2xkaWVycy1raWxsZWQtaW4tZHJvbmUtYXR0YWNrcy1ibGFtZWQtb24tcmViZWwtZ3JvdXA_dHJhZmZpY19zb3VyY2U9cnNz",
-      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
-      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T20:41:40.000Z"
-    },
-    {
-      "id": "QWwgSmF6ZWVyYXxJc3JhZWxpIHN0cmlrZSBpbiBUcmlwb2xpIG1hcmtzIGZpcnN0IGF0dGFjayBpbiBub3J0aGVybiBMZWJhbm9uIHNpbmNlIEp1bmV8aHR0cHM6Ly93d3cuYWxqYXplZXJhLmNvbS9uZXdzLzIwMjYvMTIvMzAvaXNyYWVsaS1zdHJpa2UtaW4tdHJpcG9saS1tYXJrcy1maXJzdC1hdHRhY2staW4tbm9ydGhlcm4tbGViYW5vbi1zaW5jZS1qdW5lP3RyYWZmaWNfc291cmNlPXJzcw",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "source": "Al Jazeera",
-      "category": "world",
-      "publishedAt": "2026-12-30T20:40:36.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfEJvbmRpbmcgYXQgQml0ZSBDbHViOiBUaGUgc2hhcmsgYXR0YWNrIHN1cnZpdm9yIGdyb3VwIHlvdSBob3BlIHRvIG5ldmVyIGpvaW58aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY213eTA3eDh4bjk2bz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T19:17:46.000Z"
     },
     {
       "id": "VGVjaENydW5jaHxJcyBLYWxzaGkgc3RhY2tlZCBhZ2FpbnN0IHRoZSBsaXR0bGUgZ3V5P3xodHRwczovL3RlY2hjcnVuY2guY29tLzIwMjYvMTIvMzAvaXMta2Fsc2hpLXN0YWNrZWQtYWdhaW5zdC10aGUtbGl0dGxlLWd1eS8",
@@ -336,15 +426,6 @@
       "publishedAt": "2026-12-30T18:49:46.000Z"
     },
     {
-      "id": "QkJDIFdvcmxkfEFuYWx5c2lzOiBWYW5jZSBhbmQgUnViaW8gbmF2aWdhdGUgMjAyOCBlbGVjdGlvbiB0aWdodHJvcGUgYWZ0ZXIgQ3ViYSBhdHRhY2t8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzlna2tnN3ByMzJubz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T18:49:24.000Z"
-    },
-    {
       "id": "QkJDIFdvcmxkfFNuYXBjaGF0IG93bmVyIGFncmVlcyB0byBwYXkgdXAgdG8gJDUwMG0gaW4gVVMgY2hpbGQgc2FmZXR5IHNldHRsZW1lbnR8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3dtMjJ4OHJyanZnbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
@@ -354,13 +435,13 @@
       "publishedAt": "2026-12-30T18:02:06.000Z"
     },
     {
-      "id": "QkJDIFdvcmxkfEp1ZGkgRGVuY2ggcGF5cyB0cmlidXRlIHRvICdyZW1hcmthYmxlJyBhZG9wdGlvbiByaWdodHMgY2FtcGFpZ25lciBQaGlsb21lbmEgTGVlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NtZTMzNDUweGwwNG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T17:50:01.000Z"
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYeKAmXMgc3RhdGUgYW5kIGJhbmsgc3lzdGVtcyBmYWNlIG1vdW50aW5nIGN5YmVyIHJpc2tzOiByZXNlYXJjaGVyfGh0dHBzOi8vZWNvbm9teW5leHQuY29tL3NyaS1sYW5rYXMtc3RhdGUtYW5kLWJhbmstc3lzdGVtcy1mYWNlLW1vdW50aW5nLWN5YmVyLXJpc2tzLXJlc2VhcmNoZXItMjk0MTgxLw",
+      "title": "Sri Lanka’s state and bank systems face mounting cyber risks: researcher",
+      "summary": "Warns that a single well-aimed attack could disrupt essential services, set back economic recovery and erode public trus",
+      "url": "https://economynext.com/sri-lankas-state-and-bank-systems-face-mounting-cyber-risks-researcher-294181/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T17:47:38.000Z"
     },
     {
       "id": "VGVjaENydW5jaHxUaGUgd29yc3QgaGFja3MsIGJyZWFjaGVzLCBhbmQgY3liZXJhdHRhY2tzIG9mIDIwMjZ8aHR0cHM6Ly90ZWNoY3J1bmNoLmNvbS8yMDI2LzEyLzMwL3RoZS13b3JzdC1oYWNrcy1icmVhY2hlcy1hbmQtY3liZXJhdHRhY2tzLW9mLTIwMjYv",
@@ -435,33 +516,6 @@
       "publishedAt": "2026-12-30T15:00:00.000Z"
     },
     {
-      "id": "QkJDIFdvcmxkfE5ldyBEdW5lIGZpbG0gdG8gYmUgcmVsZWFzZWQgaW4gQ2hpbmEgZGVzcGl0ZSBjYW5jZWxsYXRpb24gb2YgcHJlbWllcmV8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY3Z6ZWVkZTUyZGxkbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T12:51:21.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfENvcnNpY2FuIGNyaW1lIGZpZ3VyZSBzaG90IGRlYWQgaW4gRnJlbmNoIFJpdmllcmF8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzY0Z2dlbnhlcGtsbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Corsican crime figure shot dead in French Riviera",
-      "summary": "Joseph Menconi was ambushed in his car near the famous Promenade de la Croisette in Cannes.",
-      "url": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T11:50:23.000Z"
-    },
-    {
-      "id": "QkJDIFdvcmxkfFJlc2lkZW50IGludmVzdGlnYXRlZCBhZnRlciBlaWdodCBraWxsZWQgaW4gR2VybWFuIGJ1aWxkaW5nIGNvbGxhcHNlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2N4dmdnZWRtNTNqOG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Resident investigated after eight killed in German building collapse",
-      "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T11:30:30.000Z"
-    },
-    {
       "id": "QkJDIEJ1c2luZXNzfEdvb2dsZSBzYXlzIGN1dHRpbmctZWRnZSBBSSBjb2RlIHN0b2xlbiBpbiBDaHJpc3RtYXMgaGFja3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jdzNkZDgyOTcxamdvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
@@ -471,13 +525,58 @@
       "publishedAt": "2026-12-30T10:47:35.000Z"
     },
     {
-      "id": "QkJDIFdvcmxkfENvLXBpbG90IHdobyBzdXJ2aXZlZCBOaWdlcmlhIHBsYW5lIGNyYXNoIGRpZXMgaW4gaG9zcGl0YWx8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY21nZWUxMzJwcDQwbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
-      "summary": "All five crew members are now dead - investigators are trying to determine the cause of the crash.",
-      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "category": "world",
-      "publishedAt": "2026-12-30T10:28:38.000Z"
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNhbXBhdGggQmFuayBiYWNrcyBwaWNrbGViYWxsIGFtaWQgZ2FtZeKAmXMgcmlzaW5nIHBvcHVsYXJpdHkgaW4gU3JpIExhbmthfGh0dHBzOi8vZWNvbm9teW5leHQuY29tL3NhbXBhdGgtYmFuay1iYWNrcy1waWNrbGViYWxsLWFtaWQtZ2FtZXMtcmlzaW5nLXBvcHVsYXJpdHktaW4tc3JpLWxhbmthLTI5NDE3MC8",
+      "title": "Sampath Bank backs pickleball amid game’s rising popularity in Sri Lanka",
+      "summary": "Pickleball’s growing popularity among business leaders and entrepreneurs made it a platform to engage clients",
+      "url": "https://economynext.com/sampath-bank-backs-pickleball-amid-games-rising-popularity-in-sri-lanka-294170/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T10:45:25.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfE92ZXIgaGFsZiBvZiBTcmkgTGFua2HigJlzIDIwMjYgY2FwaXRhbCBpbnZlc3RtZW50IG5vdCBzcGVudCBpbiBmaXJzdCAxMSBtb250aHN8aHR0cHM6Ly9lY29ub215bmV4dC5jb20vb3Zlci1oYWxmLW9mLXNyaS1sYW5rYXMtMjAyNi1jYXBpdGFsLWludmVzdG1lbnQtbm90LXNwZW50LWluLWZpcnN0LTExLW1vbnRocy0yOTQxNzIv",
+      "title": "Over half of Sri Lanka’s 2026 capital investment not spent in first 11 months",
+      "summary": "ECONOMYNEXT – Sri Lanka’s government has not spent more than half of the allocated capital investment for this year, a report on government finance in the first 11 months showed. The Fiscal Review Report from January to November showed that President Anura Kumara Dissanayake’s ruling National People’s Power administration spent only Rs.782.4 billion on ‘capital […]",
+      "url": "https://economynext.com/over-half-of-sri-lankas-2026-capital-investment-not-spent-in-first-11-months-294172/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T09:44:00.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBUcmVhc3VyeSBiaWxsIHlpZWxkcyBkaXAgbWFyZ2luYWxseSBhdCB3ZWVrbHkgYXVjdGlvbnxodHRwczovL2Vjb25vbXluZXh0LmNvbS9zcmktbGFua2EtdHJlYXN1cnktYmlsbC15aWVsZHMtZGlwLW1hcmdpbmFsbHktYXQtd2Vla2x5LWF1Y3Rpb24tMjk0MTY1Lw",
+      "title": "Sri Lanka Treasury bill yields dip marginally at weekly auction",
+      "summary": "Sold 68.55 percent of bills offered",
+      "url": "https://economynext.com/sri-lanka-treasury-bill-yields-dip-marginally-at-weekly-auction-294165/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T09:38:51.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBzdG9ja3MgY2xvc2UgaGlnaGVyLCBBU1BJIGdhaW5zIDM4IHBvaW50c3xodHRwczovL2Vjb25vbXluZXh0LmNvbS9zcmktbGFua2Etc3RvY2tzLWNsb3NlLWhpZ2hlci1hc3BpLWdhaW5zLTM4LXBvaW50cy0yOTQxNjIv",
+      "title": "Sri Lanka stocks close higher, ASPI gains 38 points",
+      "summary": "Despite Wednesday's gains, the ASPI was down 8.59 percent for the year, while the S&P SL20 had declined 3.19 percent.",
+      "url": "https://economynext.com/sri-lanka-stocks-close-higher-aspi-gains-38-points-294162/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T09:17:33.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSB0byB0YXAgV29ybGQgQmFuayBmb3IgVmlzYSwgTWFzdGVyY2FyZCB0b3VyaXNtIGRhdGEgdG8gcmVwbGFjZSBleGl0IHN1cnZleXN8aHR0cHM6Ly9lY29ub215bmV4dC5jb20vc3JpLWxhbmthLXRvLXRhcC13b3JsZC1iYW5rLWZvci12aXNhLW1hc3RlcmNhcmQtdG91cmlzbS1kYXRhLXRvLXJlcGxhY2UtZXhpdC1zdXJ2ZXlzLTI5NDE1MS8",
+      "title": "Sri Lanka to tap World Bank for Visa, Mastercard tourism data to replace exit surveys",
+      "summary": "Average spending dropped from around 180 US dollars per day in 2018 to about 148 US dollars per day across nationalities",
+      "url": "https://economynext.com/sri-lanka-to-tap-world-bank-for-visa-mastercard-tourism-data-to-replace-exit-surveys-294151/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T09:11:11.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYeKAmXMgUGFuIEFzaWEgQmFuayBSczRibiBkZWJlbnR1cmUgaXNzdWUgb3ZlcnN1YnNjcmliZWR8aHR0cHM6Ly9lY29ub215bmV4dC5jb20vc3JpLWxhbmthcy1wYW4tYXNpYS1iYW5rLXJzNGJuLWRlYmVudHVyZS1pc3N1ZS1vdmVyc3Vic2NyaWJlZC0yOTQxNDQv",
+      "title": "Sri Lanka’s Pan Asia Bank Rs4bn debenture issue oversubscribed",
+      "summary": "A total of 34 applications were processed for 44,201,000 debentures of 100 rupees each",
+      "url": "https://economynext.com/sri-lankas-pan-asia-bank-rs4bn-debenture-issue-oversubscribed-294144/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T08:54:59.000Z"
     },
     {
       "id": "QkJDIFdvcmxkfFNvdXRoIEtvcmVhIHNldCB0byBlbmQgeWVhciB3aXRoIG5vIGZvcmVpZ24gYWRvcHRpb25zLCBmb3IgZmlyc3QgdGltZSBpbiA3MCB5ZWFyc3xodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jcWtnZ3p4MTgxOHJvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
@@ -487,6 +586,51 @@
       "source": "BBC World",
       "category": "world",
       "publishedAt": "2026-12-30T08:25:19.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYeKAmXMgUHJpbnRjYXJlIHJhaXNlcyBSczcwMG1uIGluIHJpZ2h0cyBpc3N1ZXxodHRwczovL2Vjb25vbXluZXh0LmNvbS9zcmktbGFua2FzLXByaW50Y2FyZS1yYWlzZXMtcnM3MDBtbi1pbi1yaWdodHMtaXNzdWUtMjk0MTQwLw",
+      "title": "Sri Lanka’s Printcare raises Rs700mn in rights issue",
+      "summary": "The printing and packaging firm allotted and listed 23,333,810 new ordinary voting shares on December 30",
+      "url": "https://economynext.com/sri-lankas-printcare-raises-rs700mn-in-rights-issue-294140/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T07:46:33.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFVkYXB1c3NlbGxhd2EgUGxhbnRhdGlvbnMgdXBzIHN0YWtlIGluIFNyaSBMYW5rYeKAmXMgVGVhIFNtYWxsaG9sZGVyIEZhY3Rvcmllc3xodHRwczovL2Vjb25vbXluZXh0LmNvbS91ZGFwdXNzZWxsYXdhLXBsYW50YXRpb25zLXVwcy1zdGFrZS1pbi1zcmktbGFua2FzLXRlYS1zbWFsbGhvbGRlci1mYWN0b3JpZXMtMjk0MTMwLw",
+      "title": "Udapussellawa Plantations ups stake in Sri Lanka’s Tea Smallholder Factories",
+      "summary": "Both companies are part of the LOLC Group and share eight common directors",
+      "url": "https://economynext.com/udapussellawa-plantations-ups-stake-in-sri-lankas-tea-smallholder-factories-294130/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T06:39:51.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBuYXJyb3dzIGJ1ZGdldCBkZWZpY2l0IGFzIHJldmVudWUgb3V0cGFjZXMgc3BlbmRpbmd8aHR0cHM6Ly9lY29ub215bmV4dC5jb20vc3JpLWxhbmthLW5hcnJvd3MtYnVkZ2V0LWRlZmljaXQtYXMtcmV2ZW51ZS1vdXRwYWNlcy1zcGVuZGluZy0yOTQwODAv",
+      "title": "Sri Lanka narrows budget deficit as revenue outpaces spending",
+      "summary": "The budget balance improved to a deficit of 15.3 billion rupees from January to November 2026,",
+      "url": "https://economynext.com/sri-lanka-narrows-budget-deficit-as-revenue-outpaces-spending-294080/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T05:36:21.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBydXBlZSBhdCAzMzQuMDUvMjAgdG8gVVMgZG9sbGFyIHNwb3QsIGJvbmQgeWllbGQgZWFzZXxodHRwczovL2Vjb25vbXluZXh0LmNvbS9zcmktbGFua2EtcnVwZWUtYXQtMzM0LTA1LTIwLXRvLXVzLWRvbGxhci1zcG90LWJvbmQteWllbGQtZWFzZS0yOTQxMjQv",
+      "title": "Sri Lanka rupee at 334.05/20 to US dollar spot, bond yield ease",
+      "summary": "Bond yields dropped further, dealers said.",
+      "url": "https://economynext.com/sri-lanka-rupee-at-334-05-20-to-us-dollar-spot-bond-yield-ease-294124/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T05:33:30.000Z"
+    },
+    {
+      "id": "RWNvbm9teU5leHQgU3JpIExhbmthfFNyaSBMYW5rYSBzdG9ja3MgdHJlbmQgaGlnaGVyIGluIG1pZC1tb3JuaW5nIHRyYWRlfGh0dHBzOi8vZWNvbm9teW5leHQuY29tL3NyaS1sYW5rYS1zdG9ja3MtdHJlbmQtaGlnaGVyLWluLW1pZC1tb3JuaW5nLXRyYWRlLTI5NDExMC8",
+      "title": "Sri Lanka stocks trend higher in mid-morning trade",
+      "summary": "Turnover at Rs137.67mn",
+      "url": "https://economynext.com/sri-lanka-stocks-trend-higher-in-mid-morning-trade-294110/",
+      "source": "EconomyNext Sri Lanka",
+      "category": "sri-lanka",
+      "publishedAt": "2026-12-30T04:45:21.000Z"
     },
     {
       "id": "QkJDIEJ1c2luZXNzfEluZGlhJ3MgYmlnZ2VzdCBjb3Jwb3JhdGUgZmV1ZHMgdGhhdCB3ZW50IHB1YmxpYyBpbiAyMDI2fGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2NxZHIxMWs0Z2U4Mm8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
@@ -660,33 +804,6 @@
       "publishedAt": "2026-12-27T19:16:26.000Z"
     },
     {
-      "id": "QkJDIEJ1c2luZXNzfEhpc3RvcmljIFBhcmlzIEJIViBkZXBhcnRtZW50IHN0b3JlIGNsb3NlcyBhZnRlciAxNzAgeWVhcnN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzYwcnJxNWdueHBybz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-27T16:09:39.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfEJveGluZyBEYXkgc2FsZXMgZm9vdGZhbGwgZG93biAxMSUgeWVhciBvbiB5ZWFyfGh0dHBzOi8vd3d3LmJiYy5jby51ay9uZXdzL2FydGljbGVzL2N2eTAwOTM5eTh5ZG8_YXRfbWVkaXVtPVJTUyZhdF9jYW1wYWlnbj1yc3M",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-26T18:08:04.000Z"
-    },
-    {
-      "id": "QkJDIEJ1c2luZXNzfEtlZXAgdGhlIGxhYmVscyBhbmQgc2VsbCBpdCBzdHJhaWdodCBhd2F5IC0gaG93IHRvIG1ha2UgbW9uZXkgZnJvbSB1bndhbnRlZCBDaHJpc3RtYXMgcHJlc2VudHN8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvYzM1eTE5dmx4OHZwbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "category": "business",
-      "publishedAt": "2026-12-26T09:50:53.000Z"
-    },
-    {
       "id": "QkJDIFRlY2hub2xvZ3l8R2VybWFuIHZvaWNlIGFjdG9ycyB3aG8gZmVhciBiZWluZyBkdWJiZWQgb3V0IG9mIGV4aXN0ZW5jZSBieSBBSXxodHRwczovL3d3dy5iYmMuY28udWsvbmV3cy9hcnRpY2xlcy9jM3JycjVnZHJldmVvP2F0X21lZGl1bT1SU1MmYXRfY2FtcGFpZ249cnNz",
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
@@ -730,15 +847,6 @@
       "source": "BBC Technology",
       "category": "technology",
       "publishedAt": "2026-12-23T12:36:17.000Z"
-    },
-    {
-      "id": "QkJDIFRlY2hub2xvZ3l8V2h5IG5ldyBVUyBjaGlwIGNvbnRyb2xzIHdpbGwgYmUgYWxsIGJ1dCBpbXBvc3NpYmxlIHRvIGVuZm9yY2V8aHR0cHM6Ly93d3cuYmJjLmNvLnVrL25ld3MvYXJ0aWNsZXMvY20yMDBwNzRwcTNlbz9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
-      "title": "Why new US chip controls will be all but impossible to enforce",
-      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "technology",
-      "publishedAt": "2026-12-23T09:57:01.000Z"
     },
     {
       "id": "QkJDIFRlY2hub2xvZ3l8VGVjaCBMaWZlfGh0dHBzOi8vd3d3LmJiYy5jby51ay9zb3VuZHMvcGxheS93M2N0OGp6MT9hdF9tZWRpdW09UlNTJmF0X2NhbXBhaWduPXJzcw",
